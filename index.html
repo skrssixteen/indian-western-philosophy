@@ -1,0 +1,1983 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Darshana &amp; Sophia — Indian &amp; Western Philosophy | भारतीय एवं पाश्चात्य दर्शन</title>
+  <meta name="description" content="A comprehensive bilingual (English &amp; Hindi) academic portal on Indian Philosophy (Darshana) and Western Philosophy by Shubham Kumar Singh, Assistant Professor, S-VYASA Deemed to be University.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #faf7f2;
+      --bg-alt: #f2ece1;
+      --surface: #ffffff;
+      --surface-hover: #fffdf9;
+      --border: #e5dccb;
+      --text: #1e1b18;
+      --text-muted: #5c544a;
+      --accent-indian: #b45309;
+      --accent-indian-bg: #fef3c7;
+      --accent-indian-border: #f59e0b;
+      --accent-western: #1d4ed8;
+      --accent-western-bg: #dbeafe;
+      --accent-western-border: #3b82f6;
+      --accent-gold: #9a3412;
+      --shadow: 0 4px 20px rgba(30, 27, 24, 0.06);
+      --shadow-lg: 0 12px 36px rgba(30, 27, 24, 0.12);
+      --radius: 14px;
+      --font-sans: 'Inter', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+      --font-serif: 'Cormorant Garamond', 'Noto Serif Devanagari', Georgia, serif;
+    }
+
+    [data-theme="dark"] {
+      --bg: #121110;
+      --bg-alt: #1b1917;
+      --surface: #221f1c;
+      --surface-hover: #2a2622;
+      --border: #35302b;
+      --text: #f5f0e8;
+      --text-muted: #b3a99c;
+      --accent-indian: #f59e0b;
+      --accent-indian-bg: rgba(245, 158, 11, 0.14);
+      --accent-indian-border: rgba(245, 158, 11, 0.4);
+      --accent-western: #60a5fa;
+      --accent-western-bg: rgba(96, 165, 250, 0.14);
+      --accent-western-border: rgba(96, 165, 250, 0.4);
+      --accent-gold: #fbbf24;
+      --shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+      --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.55);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--font-sans);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      transition: background 0.25s, color 0.25s;
+      overflow-x: hidden;
+    }
+
+    [data-lang="en"] .hi { display: none !important; }
+    [data-lang="hi"] .en { display: none !important; }
+    [data-lang="both"] .hi {
+      display: block;
+      margin-top: 0.25rem;
+      color: var(--text-muted);
+      font-size: 0.94em;
+    }
+    [data-lang="both"] span.hi {
+      display: inline;
+      margin-left: 0.35rem;
+      font-size: 0.92em;
+    }
+    [data-lang="both"] .en { display: block; }
+    [data-lang="both"] span.en { display: inline; }
+
+    header.topbar {
+      position: sticky;
+      top: 0;
+      z-index: 90;
+      background: color-mix(in srgb, var(--surface) 90%, transparent);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-wrap {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0.75rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      text-decoration: none;
+      color: var(--text);
+    }
+    .brand-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--accent-indian), var(--accent-western));
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 1.2rem;
+      flex-shrink: 0;
+    }
+    .brand-title {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 1.25rem;
+      line-height: 1.15;
+    }
+    .brand-sub {
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      letter-spacing: 0.02em;
+    }
+
+    nav.nav-links {
+      display: flex;
+      align-items: center;
+      gap: 0.25rem;
+      flex-wrap: wrap;
+    }
+    nav.nav-links a {
+      text-decoration: none;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      font-weight: 500;
+      padding: 0.42rem 0.72rem;
+      border-radius: 8px;
+      transition: all 0.2s;
+    }
+    nav.nav-links a:hover, nav.nav-links a.active {
+      color: var(--text);
+      background: var(--bg-alt);
+    }
+
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .lang-group {
+      display: inline-flex;
+      background: var(--bg-alt);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 2px;
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.34rem 0.62rem;
+      border-radius: 7px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .lang-btn.active {
+      background: var(--surface);
+      color: var(--text);
+      box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+    }
+    .theme-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      font-size: 1rem;
+      transition: background 0.2s;
+    }
+    .theme-btn:hover { background: var(--bg-alt); }
+
+    .hero {
+      position: relative;
+      padding: 3.5rem 1.25rem 2.75rem;
+      background:
+        radial-gradient(circle at 12% 20%, color-mix(in srgb, var(--accent-indian) 12%, transparent), transparent 45%),
+        radial-gradient(circle at 88% 25%, color-mix(in srgb, var(--accent-western) 12%, transparent), transparent 45%),
+        var(--bg);
+      border-bottom: 1px solid var(--border);
+    }
+    .hero-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.45fr 1fr;
+      gap: 2.25rem;
+      align-items: center;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.35rem 0.85rem;
+      border-radius: 999px;
+      background: var(--accent-indian-bg);
+      color: var(--accent-indian);
+      border: 1px solid var(--accent-indian-border);
+      margin-bottom: 1rem;
+    }
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.1rem, 4.2vw, 3.35rem);
+      line-height: 1.12;
+      margin-bottom: 0.9rem;
+      letter-spacing: -0.01em;
+    }
+    .hero-desc {
+      font-size: 1.03rem;
+      color: var(--text-muted);
+      max-width: 640px;
+      margin-bottom: 1.5rem;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.68rem 1.25rem;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: transform 0.15s, box-shadow 0.2s, background 0.2s;
+      font-family: inherit;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-indian { background: var(--accent-indian); color: #fff; }
+    .btn-western { background: var(--accent-western); color: #fff; }
+    .btn-outline { background: var(--surface); color: var(--text); border-color: var(--border); }
+
+    .author-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 1.5rem;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+    .author-card::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--accent-indian), var(--accent-western));
+    }
+    .author-top {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+    .author-avatar {
+      width: 58px;
+      height: 58px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #b45309, #1d4ed8);
+      color: #fff;
+      font-family: var(--font-serif);
+      font-size: 1.6rem;
+      font-weight: 700;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .author-label {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-indian);
+      font-weight: 700;
+    }
+    .author-name {
+      font-family: var(--font-serif);
+      font-size: 1.45rem;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+    .author-role {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-bottom: 0.85rem;
+    }
+    .author-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.55rem;
+      padding-top: 0.85rem;
+      border-top: 1px solid var(--border);
+    }
+    .stat-box {
+      background: var(--bg-alt);
+      border-radius: 10px;
+      padding: 0.55rem 0.5rem;
+      text-align: center;
+    }
+    .stat-num { font-weight: 700; font-size: 1.15rem; color: var(--text); }
+    .stat-lbl { font-size: 0.7rem; color: var(--text-muted); }
+
+    main {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 2.25rem 1.25rem 4rem;
+    }
+
+    section.block { margin-bottom: 4rem; scroll-margin-top: 84px; }
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.5rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .section-kicker {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 0.25rem;
+    }
+    .kicker-indian { color: var(--accent-indian); }
+    .kicker-western { color: var(--accent-western); }
+    .section-head h2 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.65rem, 3vw, 2.35rem);
+      line-height: 1.15;
+    }
+
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 1.5rem;
+    }
+    .search-box { position: relative; flex: 1 1 280px; max-width: 440px; }
+    .search-box input {
+      width: 100%;
+      padding: 0.65rem 1rem 0.65rem 2.45rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.9rem;
+      outline: none;
+    }
+    .search-box input:focus { border-color: var(--accent-indian); }
+    .search-icon {
+      position: absolute;
+      left: 0.85rem;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-muted);
+      pointer-events: none;
+    }
+    .filter-pills { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+    .pill {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-muted);
+      padding: 0.42rem 0.85rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+      transition: all 0.2s;
+    }
+    .pill:hover { border-color: var(--text-muted); color: var(--text); }
+    .pill.active-indian { background: var(--accent-indian); border-color: var(--accent-indian); color: #fff; }
+    .pill.active-western { background: var(--accent-western); border-color: var(--accent-western); color: #fff; }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 1.25rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.35rem;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+      cursor: pointer;
+    }
+    .card:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); }
+    .card.indian:hover { border-color: var(--accent-indian-border); }
+    .card.western:hover { border-color: var(--accent-western-border); }
+
+    .card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 0.5rem; }
+    .tag { font-size: 0.72rem; font-weight: 700; padding: 0.22rem 0.62rem; border-radius: 6px; letter-spacing: 0.02em; }
+    .tag-astika { background: var(--accent-indian-bg); color: var(--accent-indian); }
+    .tag-nastika { background: #fce7f3; color: #9d174d; }
+    [data-theme="dark"] .tag-nastika { background: rgba(244, 114, 182, 0.16); color: #f472b6; }
+    .tag-vedanta { background: #ecfdf5; color: #047857; }
+    [data-theme="dark"] .tag-vedanta { background: rgba(52, 211, 153, 0.16); color: #34d399; }
+    .tag-western { background: var(--accent-western-bg); color: var(--accent-western); }
+
+    .card-era { font-size: 0.75rem; color: var(--text-muted); font-weight: 500; }
+    .card h3 { font-family: var(--font-serif); font-size: 1.4rem; line-height: 1.2; }
+    .card-founder { font-size: 0.84rem; color: var(--text-muted); font-weight: 500; }
+    .card-summary { font-size: 0.9rem; color: var(--text); flex: 1; }
+    .card-meta { display: flex; flex-wrap: wrap; gap: 0.35rem; padding-top: 0.5rem; border-top: 1px dashed var(--border); }
+    .chip { font-size: 0.73rem; background: var(--bg-alt); color: var(--text-muted); padding: 0.2rem 0.52rem; border-radius: 6px; }
+    .card-cta { font-size: 0.82rem; font-weight: 600; display: inline-flex; align-items: center; gap: 0.3rem; margin-top: 0.15rem; }
+    .card.indian .card-cta { color: var(--accent-indian); }
+    .card.western .card-cta { color: var(--accent-western); }
+
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+    table { width: 100%; border-collapse: collapse; min-width: 680px; }
+    th, td { padding: 0.95rem 1.1rem; text-align: left; border-bottom: 1px solid var(--border); vertical-align: top; font-size: 0.9rem; }
+    th { background: var(--bg-alt); font-weight: 700; font-size: 0.85rem; }
+    tr:last-child td { border-bottom: none; }
+
+    .bridge-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 1.15rem; }
+    .bridge-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.25rem; box-shadow: var(--shadow); }
+    .bridge-pair { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; margin-bottom: 0.75rem; flex-wrap: wrap; }
+    .bridge-side { font-size: 0.8rem; font-weight: 700; padding: 0.28rem 0.65rem; border-radius: 8px; }
+    .bridge-in { background: var(--accent-indian-bg); color: var(--accent-indian); }
+    .bridge-we { background: var(--accent-western-bg); color: var(--accent-western); }
+    .bridge-arrow { color: var(--text-muted); font-weight: 700; }
+
+    .timeline-grid { display: grid; gap: 0.85rem; }
+    .tl-row {
+      display: grid;
+      grid-template-columns: 145px 1fr 1fr;
+      gap: 1rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1rem 1.15rem;
+      align-items: start;
+    }
+    .tl-period { font-family: var(--font-serif); font-weight: 700; font-size: 1.08rem; color: var(--accent-gold); }
+    .tl-col { font-size: 0.88rem; }
+    .tl-label { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.2rem; }
+
+    .quiz-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.75rem;
+      box-shadow: var(--shadow);
+      max-width: 820px;
+    }
+    .quiz-progress { display: flex; justify-content: space-between; align-items: center; font-size: 0.84rem; color: var(--text-muted); margin-bottom: 1rem; }
+    .quiz-q { font-family: var(--font-serif); font-size: 1.38rem; font-weight: 700; margin-bottom: 1.1rem; }
+    .quiz-opts { display: grid; gap: 0.65rem; margin-bottom: 1rem; }
+    .quiz-opt {
+      text-align: left;
+      padding: 0.85rem 1rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.92rem;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .quiz-opt:hover:not(:disabled) { border-color: var(--accent-indian); background: var(--surface-hover); }
+    .quiz-opt.correct { background: #dcfce7; border-color: #16a34a; color: #14532d; font-weight: 600; }
+    .quiz-opt.wrong { background: #fee2e2; border-color: #dc2626; color: #7f1d1d; }
+    [data-theme="dark"] .quiz-opt.correct { background: rgba(22, 163, 74, 0.2); color: #86efac; }
+    [data-theme="dark"] .quiz-opt.wrong { background: rgba(220, 38, 38, 0.2); color: #fca5a5; }
+    .quiz-explain {
+      padding: 0.95rem 1.1rem;
+      border-radius: 10px;
+      background: var(--bg-alt);
+      border-left: 4px solid var(--accent-indian);
+      font-size: 0.9rem;
+      margin-bottom: 1rem;
+      display: none;
+    }
+    .quiz-explain.show { display: block; }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 13, 11, 0.65);
+      backdrop-filter: blur(5px);
+      z-index: 200;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      max-width: 780px;
+      width: 100%;
+      max-height: 88vh;
+      overflow-y: auto;
+      padding: 1.75rem;
+      box-shadow: var(--shadow-lg);
+      position: relative;
+    }
+    .modal-close {
+      position: sticky;
+      top: 0;
+      float: right;
+      border: 1px solid var(--border);
+      background: var(--bg-alt);
+      color: var(--text);
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      cursor: pointer;
+      font-size: 1.1rem;
+      display: grid;
+      place-items: center;
+    }
+    .modal h3 { font-family: var(--font-serif); font-size: 1.85rem; margin: 0.5rem 0 0.25rem; }
+    .modal-grid { display: grid; gap: 1rem; margin-top: 1.25rem; }
+    .modal-sec { background: var(--bg); border: 1px solid var(--border); border-radius: 12px; padding: 1rem 1.15rem; }
+    .modal-sec h4 { font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent-indian); margin-bottom: 0.45rem; }
+    .modal-sec.western-sec h4 { color: var(--accent-western); }
+    .quote-box {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.15rem;
+      padding: 0.9rem 1.1rem;
+      background: var(--bg-alt);
+      border-left: 3px solid var(--accent-gold);
+      border-radius: 0 10px 10px 0;
+      margin-top: 1rem;
+    }
+
+    footer { border-top: 1px solid var(--border); background: var(--surface); padding: 2.25rem 1.25rem; }
+    .footer-inner { max-width: 1240px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.25rem; }
+    .footer-author strong { font-family: var(--font-serif); font-size: 1.25rem; display: block; }
+    .footer-author span { font-size: 0.86rem; color: var(--text-muted); display: block; }
+    .empty-state { grid-column: 1 / -1; text-align: center; padding: 2.5rem; background: var(--surface); border: 1px dashed var(--border); border-radius: var(--radius); color: var(--text-muted); }
+
+    @media (max-width: 860px) {
+      .hero-inner { grid-template-columns: 1fr; }
+      .tl-row { grid-template-columns: 1fr; }
+      nav.nav-links { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="nav-wrap">
+      <a href="#top" class="brand">
+        <div class="brand-icon">द</div>
+        <div>
+          <div class="brand-title">
+            <span class="en">Darshana &amp; Sophia</span>
+            <span class="hi">दर्शन एवं सोफिया</span>
+          </div>
+          <div class="brand-sub">
+            <span class="en">Indian &amp; Western Philosophy</span>
+            <span class="hi">भारतीय एवं पाश्चात्य दर्शन</span>
+          </div>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#indian"><span class="en">Indian</span><span class="hi">भारतीय</span></a>
+        <a href="#western"><span class="en">Western</span><span class="hi">पाश्चात्य</span></a>
+        <a href="#comparison"><span class="en">Comparison</span><span class="hi">तुलना</span></a>
+        <a href="#dialogues"><span class="en">Dialogues</span><span class="hi">संवाद</span></a>
+        <a href="#timeline"><span class="en">Timeline</span><span class="hi">कालक्रम</span></a>
+        <a href="#quiz"><span class="en">Quiz</span><span class="hi">प्रश्नोत्तरी</span></a>
+      </nav>
+
+      <div class="controls">
+        <div class="lang-group" role="group" aria-label="Language Selector">
+          <button type="button" class="lang-btn active" data-set-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-set-lang="hi">हिन्दी</button>
+          <button type="button" class="lang-btn" data-set-lang="both">EN + हिं</button>
+        </div>
+        <button type="button" class="theme-btn" id="themeToggle" title="Toggle Dark/Light Theme" aria-label="Toggle Theme">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <div>
+        <div class="hero-badge">
+          <span>✦</span>
+          <span class="en">Bilingual Academic Reference • English &amp; हिन्दी</span>
+          <span class="hi">द्विभाषी अकादमिक संदर्भ • हिन्दी एवं English</span>
+        </div>
+        <h1>
+          <span class="en">Indian &amp; Western Philosophy in Depth</span>
+          <span class="hi">भारतीय एवं पाश्चात्य दर्शन: एक विस्तृत अध्ययन</span>
+        </h1>
+        <p class="hero-desc">
+          <span class="en">An interactive scholarly compendium exploring the nine classical Indian Darshanas (Astika &amp; Nastika), major Vedanta traditions, and Western philosophical epochs from the Pre-Socratics to Postmodernism — complete with Pramanas, metaphysics, cross-cultural dialogues, and bilingual practice quizzes.</span>
+          <span class="hi">भारतीय दर्शन के नौ प्रमुख संप्रदायों (आस्तिक एवं नास्तिक), वेदांत की प्रमुख शाखाओं और सुकरात-पूर्व से उत्तर-आधुनिक काल तक के पाश्चात्य दर्शन का एक संवादात्मक अकादमिक कोष — प्रमाण-शास्त्र, तत्त्वमीमांसा, अंतर-सांस्कृतिक संवाद और द्विभाषी प्रश्नोत्तरी सहित।</span>
+        </p>
+        <div class="hero-actions">
+          <a href="#indian" class="btn btn-indian">
+            <span class="en">Explore Indian Darshanas</span>
+            <span class="hi">भारतीय दर्शन पढ़ें</span>
+          </a>
+          <a href="#western" class="btn btn-western">
+            <span class="en">Explore Western Epochs</span>
+            <span class="hi">पाश्चात्य दर्शन पढ़ें</span>
+          </a>
+          <a href="#quiz" class="btn btn-outline">
+            <span class="en">Take Practice Quiz</span>
+            <span class="hi">अभ्यास प्रश्नोत्तरी</span>
+          </a>
+        </div>
+      </div>
+
+      <aside class="author-card" aria-label="Author Profile">
+        <div class="author-top">
+          <div class="author-avatar">SK</div>
+          <div>
+            <div class="author-label">
+              <span class="en">Authored &amp; Curated By</span>
+              <span class="hi">लेखक एवं संकलक</span>
+            </div>
+            <div class="author-name">
+              <span class="en">Shubham Kumar Singh</span>
+              <span class="hi">शुभम कुमार सिंह</span>
+            </div>
+          </div>
+        </div>
+        <div class="author-role">
+          <div class="en">
+            <strong>Assistant Professor</strong>, Department of Science &amp; Humanities<br>
+            S-VYASA Deemed to be University<br>
+            Yoga Teacher &amp; Founder, Stred Yoga
+          </div>
+          <div class="hi">
+            <strong>सहायक प्राध्यापक</strong>, विज्ञान एवं मानविकी विभाग<br>
+            एस-व्यासा डीम्ड टू बी यूनिवर्सिटी (S-VYASA)<br>
+            योग शिक्षक एवं संस्थापक, स्ट्रेड योगा
+          </div>
+        </div>
+        <div class="author-stats">
+          <div class="stat-box">
+            <div class="stat-num">12</div>
+            <div class="stat-lbl"><span class="en">Indian Schools</span><span class="hi">भारतीय संप्रदाय</span></div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num">12</div>
+            <div class="stat-lbl"><span class="en">Western Traditions</span><span class="hi">पाश्चात्य धाराएँ</span></div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num">12</div>
+            <div class="stat-lbl"><span class="en">Practice MCQs</span><span class="hi">अभ्यास प्रश्न</span></div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <main>
+    <section class="block" id="indian">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker kicker-indian">
+            <span class="en">Part I • Bharatiya Darshana</span>
+            <span class="hi">भाग १ • भारतीय दर्शन</span>
+          </div>
+          <h2>
+            <span class="en">Indian Philosophy: Orthodox (Astika), Heterodox (Nastika) &amp; Vedanta</span>
+            <span class="hi">भारतीय दर्शन: आस्तिक, नास्तिक एवं वेदांत परंपराएँ</span>
+          </h2>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="indianSearch" placeholder="Search Sankhya, Yoga, Advaita, Nyaya, Buddhism / सांख्य, योग, अद्वैत खोजें...">
+        </div>
+        <div class="filter-pills" id="indianFilters">
+          <button type="button" class="pill active-indian" data-filter="all"><span class="en">All (12)</span><span class="hi">सभी (१२)</span></button>
+          <button type="button" class="pill" data-filter="astika"><span class="en">Astika / Shad-Darshana (6)</span><span class="hi">आस्तिक / षड्दर्शन (६)</span></button>
+          <button type="button" class="pill" data-filter="vedanta"><span class="en">Vedanta Sub-schools (3)</span><span class="hi">वेदांत शाखाएँ (३)</span></button>
+          <button type="button" class="pill" data-filter="nastika"><span class="en">Nastika / Heterodox (3)</span><span class="hi">नास्तिक दर्शन (३)</span></button>
+        </div>
+      </div>
+
+      <div class="cards-grid" id="indianGrid"></div>
+    </section>
+
+    <section class="block" id="western">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker kicker-western">
+            <span class="en">Part II • Western Tradition (Philosophia)</span>
+            <span class="hi">भाग २ • पाश्चात्य दर्शन परंपरा</span>
+          </div>
+          <h2>
+            <span class="en">Western Philosophy: Ancient, Medieval, Modern &amp; Contemporary</span>
+            <span class="hi">पाश्चात्य दर्शन: प्राचीन, मध्यकालीन, आधुनिक एवं समकालीन</span>
+          </h2>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="westernSearch" placeholder="Search Plato, Kant, Descartes, Hume, Sartre / प्लेटो, कांट, देकार्त खोजें...">
+        </div>
+        <div class="filter-pills" id="westernFilters">
+          <button type="button" class="pill active-western" data-filter="all"><span class="en">All (12)</span><span class="hi">सभी (१२)</span></button>
+          <button type="button" class="pill" data-filter="ancient"><span class="en">Ancient (5)</span><span class="hi">प्राचीन (५)</span></button>
+          <button type="button" class="pill" data-filter="medieval"><span class="en">Medieval (1)</span><span class="hi">मध्यकालीन (१)</span></button>
+          <button type="button" class="pill" data-filter="modern"><span class="en">Modern (4)</span><span class="hi">आधुनिक (४)</span></button>
+          <button type="button" class="pill" data-filter="contemporary"><span class="en">Contemporary (2)</span><span class="hi">समकालीन (२)</span></button>
+        </div>
+      </div>
+
+      <div class="cards-grid" id="westernGrid"></div>
+    </section>
+
+    <section class="block" id="comparison">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker kicker-indian">
+            <span class="en">Part III • Structural Synthesis</span>
+            <span class="hi">भाग ३ • संरचनात्मक संश्लेषण</span>
+          </div>
+          <h2>
+            <span class="en">Indian vs. Western Philosophy: Core Comparison</span>
+            <span class="hi">भारतीय बनाम पाश्चात्य दर्शन: मूल तुलना</span>
+          </h2>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th><span class="en">Dimension</span><span class="hi">आयाम</span></th>
+              <th><span class="en">Indian Philosophy (Darshana)</span><span class="hi">भारतीय दर्शन</span></th>
+              <th><span class="en">Western Philosophy (Philosophia)</span><span class="hi">पाश्चात्य दर्शन</span></th>
+            </tr>
+          </thead>
+          <tbody id="comparisonBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="block" id="dialogues">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker kicker-western">
+            <span class="en">Part IV • East Meets West</span>
+            <span class="hi">भाग ४ • पूर्व एवं पश्चिम का संवाद</span>
+          </div>
+          <h2>
+            <span class="en">Cross-Cultural Philosophical Dialogues</span>
+            <span class="hi">अंतर-सांस्कृतिक दार्शनिक संवाद</span>
+          </h2>
+        </div>
+      </div>
+      <div class="bridge-grid" id="bridgeGrid"></div>
+    </section>
+
+    <section class="block" id="timeline">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker kicker-indian">
+            <span class="en">Part V • Parallel Chronology</span>
+            <span class="hi">भाग ५ • समानांतर कालक्रम</span>
+          </div>
+          <h2>
+            <span class="en">Synchronized Historical Timeline</span>
+            <span class="hi">ऐतिहासिक कालक्रम (भारतीय एवं पाश्चात्य)</span>
+          </h2>
+        </div>
+      </div>
+      <div class="timeline-grid" id="timelineGrid"></div>
+    </section>
+
+    <section class="block" id="quiz">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker kicker-western">
+            <span class="en">Part VI • Self-Assessment (UGC NET &amp; UPSC Style)</span>
+            <span class="hi">भाग ६ • स्व-मूल्यांकन प्रश्नोत्तरी</span>
+          </div>
+          <h2>
+            <span class="en">Bilingual Philosophy Practice Quiz</span>
+            <span class="hi">द्विभाषी दर्शन अभ्यास प्रश्नोत्तरी</span>
+          </h2>
+        </div>
+      </div>
+
+      <div class="quiz-box" id="quizBox"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-author">
+        <strong>
+          <span class="en">Shubham Kumar Singh</span>
+          <span class="hi">शुभम कुमार सिंह</span>
+        </strong>
+        <span>
+          <span class="en">Assistant Professor, Department of Science &amp; Humanities, S-VYASA Deemed to be University</span>
+          <span class="hi">सहायक प्राध्यापक, विज्ञान एवं मानविकी विभाग, एस-व्यासा डीम्ड टू बी यूनिवर्सिटी</span>
+        </span>
+        <span>
+          <span class="en">Yoga Teacher &amp; Founder, Stred Yoga • Open Educational Resource</span>
+          <span class="hi">योग शिक्षक एवं संस्थापक, स्ट्रेड योगा • मुक्त शैक्षिक संसाधन</span>
+        </span>
+      </div>
+      <div style="font-size:0.84rem; color:var(--text-muted);">
+        <span class="en">© 2026 Shubham Kumar Singh • Darshana &amp; Sophia</span>
+        <span class="hi">© २०२६ शुभम कुमार सिंह • दर्शन एवं सोफिया</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close">✕</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <script>
+    const INDIAN_SCHOOLS = [
+      {
+        id: 'sankhya',
+        category: 'astika',
+        tagEn: 'Astika • Shad-Darshana',
+        tagHi: 'आस्तिक • षड्दर्शन',
+        eraEn: 'c. 6th Century BCE (Classical: 4th C. CE)',
+        eraHi: 'लगभग ६ठी शताब्दी ई.पू.',
+        titleEn: 'Sankhya (Dualistic Realism)',
+        titleHi: 'सांख्य दर्शन (द्वैतवादी यथार्थवाद)',
+        founderEn: 'Maharshi Kapila • Text: Sankhya Karika (Ishvarakrishna)',
+        founderHi: 'महर्षि कपिल • प्रमुख ग्रंथ: सांख्यकारिका (ईश्वरकृष्ण)',
+        summaryEn: 'The oldest systematic Indian philosophy explaining the cosmos through two eternal realities: Purusha (pure consciousness) and Prakriti (primordial matter composed of Sattva, Rajas, and Tamas).',
+        summaryHi: 'भारत का प्राचीनतम व्यवस्थित दर्शन, जो सृष्टि की व्याख्या दो नित्य तत्त्वों—पुरुष (शुद्ध चेतना) और प्रकृति (सत्त्व, रजस्, तमस् से निर्मित मूल द्रव्य)—के माध्यम से करता है।',
+        chipsEn: ['25 Tattvas', 'Triguna', 'Satkaryavada', '3 Pramanas'],
+        chipsHi: ['२५ तत्त्व', 'त्रिगुण', 'सत्कार्यवाद', '३ प्रमाण'],
+        metaphysicsEn: 'Advocates radical dualism (Dvaita) of Purusha (plural, passive, witness consciousness) and Prakriti (single, active, unconscious source of the 23 evolutes: Mahat/Buddhi, Ahamkara, Manas, 5 Jnanendriyas, 5 Karmendriyas, 5 Tanmatras, and 5 Mahabhutas). Follows Satkaryavada (effect pre-exists in its material cause). Classical Sankhya is Nirishvara (non-theistic).',
+        metaphysicsHi: 'पुरुष (अनेक, निष्क्रिय, साक्षी चेतना) और प्रकृति (एक, सक्रिय, जड़ मूल कारण) का द्वैतवाद प्रस्तुत करता है। प्रकृति से २३ तत्त्वों (महत्/बुद्धि, अहंकार, मन, ५ ज्ञानेंद्रियाँ, ५ कर्मेंद्रियाँ, ५ तन्मात्राएँ, ५ महाभूत) का विकास होता है। यह सत्कार्यवाद (कार्य कारण में पूर्व से विद्यमान है) को मानता है और मूलतः निरीश्वरवादी है।',
+        epistemologyEn: 'Accepts 3 Pramanas: Pratyaksha (direct perception), Anumana (inference), and Shabda / Aptavachana (reliable testimony). Error arises from Viveka-agraha (non-discrimination between Purusha and Prakriti).',
+        epistemologyHi: '३ प्रमाण स्वीकार करता है: प्रत्यक्ष, अनुमान और शब्द (आप्तवचन)। अज्ञान का मूल कारण पुरुष और प्रकृति के बीच विवेक का अभाव (अविवेक) है।',
+        ethicsEn: 'Suffering is threefold: Adhyatmika (internal), Adhibhautika (external beings), and Adhidaivika (cosmic/natural). Liberation (Kaivalya) is attained through Viveka-jnana (discriminative wisdom) realizing that Purusha is distinct from the body-mind complex.',
+        ethicsHi: 'दुःख तीन प्रकार के हैं: आध्यात्मिक, आधिभौतिक और आधिदैविक। कैवल्य (मोक्ष) की प्राप्ति विवेकज्ञान से होती है—यह बोध कि पुरुष प्रकृति और मन-शरीर से पूर्णतः पृथक् है।',
+        quoteEn: '“From the torment of the threefold suffering arises the inquiry into the means of its absolute cessation.” — Sankhya Karika 1',
+        quoteHi: '“दुःखत्रयाभिघातात् जिज्ञासा तदपघातके हेतौ।” — सांख्यकारिका १'
+      },
+      {
+        id: 'yoga',
+        category: 'astika',
+        tagEn: 'Astika • Shad-Darshana',
+        tagHi: 'आस्तिक • षड्दर्शन',
+        eraEn: 'c. 2nd Century BCE – 4th Century CE',
+        eraHi: 'लगभग २री श. ई.पू. – ४थी श. ई.',
+        titleEn: 'Yoga (Psychophysical Discipline)',
+        titleHi: 'योग दर्शन (मनो-शारीरिक साधना)',
+        founderEn: 'Maharshi Patanjali • Text: Yoga Sutras (Vyasa Bhashya)',
+        founderHi: 'महर्षि पतंजलि • प्रमुख ग्रंथ: योगसूत्र (व्यास भाष्य)',
+        summaryEn: 'The practical counterpart to Sankhya (Seshvara Sankhya), mapping the psychology of the mind (Chitta) and presenting the Eightfold Path (Ashtanga Yoga) to still mental fluctuations.',
+        summaryHi: 'सांख्य का व्यावहारिक पक्ष (सेश्वर सांख्य), जो चित्त के मनोविज्ञान और चित्तवृत्तियों के निरोध हेतु अष्टांग योग का वैज्ञानिक मार्ग प्रस्तुत करता है।',
+        chipsEn: ['Ashtanga Yoga', 'Chitta Vritti', 'Ishvara', 'Samadhi'],
+        chipsHi: ['अष्टांग योग', 'चित्तवृत्ति निरोध', 'ईश्वर प्रणिधान', 'समाधि'],
+        metaphysicsEn: 'Accepts Sankhya’s 25 Tattvas and adds a 26th: Ishvara, defined as a special Purusha (Purusha-vishesha) untouched by afflictions (Kleshas), karma, or its fruits. Five Kleshas—Avidya, Asmita, Raga, Dvesha, and Abhinivesha—bind consciousness.',
+        metaphysicsHi: 'सांख्य के २५ तत्त्वों को स्वीकार करते हुए २६वें तत्त्व ‘ईश्वर’ को जोड़ता है, जो क्लेश, कर्म और विपाक से अछूता पुरुष-विशेष है। अविद्या, अस्मिता, राग, द्वेष और अभिनिवेश—ये पाँच क्लेश बंधन के कारण हैं।',
+        epistemologyEn: 'Accepts 3 Pramanas (Pratyaksha, Anumana, Agama) as one of the five Chitta Vrittis (Pramana, Viparyaya, Vikalpa, Nidra, Smriti). Culminates in Ritambhara Prajna (truth-bearing direct intuitive insight in Samadhi).',
+        epistemologyHi: 'प्रत्यक्ष, अनुमान और आगम—३ प्रमाणों को चित्त की पाँच वृत्तियों (प्रमाण, विपर्यय, विकल्प, निद्रा, स्मृति) में से एक मानता है। समाधि में ऋतंभरा प्रज्ञा (सत्य-धारिणी प्रत्यक्ष अनुभूति) का उदय होता है।',
+        ethicsEn: 'Ashtanga Yoga: Yama (Ahimsa, Satya, Asteya, Brahmacharya, Aparigraha), Niyama (Saucha, Santosha, Tapas, Svadhyaya, Ishvarapranidhana), Asana, Pranayama, Pratyahara, Dharana, Dhyana, and Samadhi leading to Kaivalya.',
+        ethicsHi: 'अष्टांग योग: यम (अहिंसा, सत्य, अस्तेय, ब्रह्मचर्य, अपरिग्रह), नियम (शौच, संतोष, तप, स्वाध्याय, ईश्वरप्रणिधान), आसन, प्राणायाम, प्रत्याहार, धारणा, ध्यान और समाधि द्वारा कैवल्य की सिद्धि।',
+        quoteEn: '“Yogash Chitta-Vritti-Nirodhah — Yoga is the cessation of the fluctuations of the mind-field.” — Yoga Sutra 1.2',
+        quoteHi: '“योगश्चित्तवृत्तिनिरोधः — चित्त की वृत्तियों का निरोध ही योग है।” — योगसूत्र १.२'
+      },
+      {
+        id: 'nyaya',
+        category: 'astika',
+        tagEn: 'Astika • Shad-Darshana',
+        tagHi: 'आस्तिक • षड्दर्शन',
+        eraEn: 'c. 2nd Century BCE',
+        eraHi: 'लगभग २री शताब्दी ई.पू.',
+        titleEn: 'Nyaya (Logic & Epistemology)',
+        titleHi: 'न्याय दर्शन (तर्क एवं प्रमाणशास्त्र)',
+        founderEn: 'Maharshi Akshapada Gautama • Text: Nyaya Sutras',
+        founderHi: 'महर्षि अक्षपाद गौतम • प्रमुख ग्रंथ: न्यायसूत्र',
+        summaryEn: 'The foundational Indian school of formal logic, critical debate, and epistemology, establishing rigorous rules for valid knowledge (Prama), inference (Anumana), and detecting fallacies (Hetvabhasa).',
+        summaryHi: 'भारतीय तर्कशास्त्र, वाद-विद्या और ज्ञानमीमांसा का आधारभूत संप्रदाय, जो यथार्थ ज्ञान (प्रमा), अनुमान की पंच-अवयव पद्धति और हेत्वाभासों का सूक्ष्म विश्लेषण करता है।',
+        chipsEn: ['4 Pramanas', '16 Padarthas', 'Panchavayava', 'Asatkaryavada'],
+        chipsHi: ['४ प्रमाण', '१६ पदार्थ', 'पंचावयव न्याय', 'असत्कार्यवाद'],
+        metaphysicsEn: 'Pluralistic realism recognizing eternal souls (Atman), atoms (borrowed from Vaisheshika), and a personal Creator God (Ishvara) as the efficient cause of the universe. Upholds Asatkaryavada (Arambhavada): the effect is a brand-new creation.',
+        metaphysicsHi: 'बहुलवादी यथार्थवाद जो अनेक नित्य आत्माओं, परमाणुओं और जगत् के निमित्त कारण ईश्वर को मानता है। असत्कार्यवाद (आरंभवाद) के अनुसार कार्य एक नवीन सृष्टि है।',
+        epistemologyEn: 'Accepts 4 Pramanas: Pratyaksha (Perception), Anumana (Inference), Upamana (Comparison/Analogy), and Shabda (Verbal Testimony). Famous 5-step syllogism: Pratijna (Proposition), Hetu (Reason), Udaharana (Example with Vyapti), Upanaya (Application), and Nigamana (Conclusion).',
+        epistemologyHi: '४ प्रमाण: प्रत्यक्ष, अनुमान, उपमान और शब्द। प्रसिद्ध पंचावयव अनुमान: प्रतिज्ञा, हेतु, उदाहरण (व्याप्ति सहित), उपनय और निगमन। सत्यता की कसौटी परतःप्रामाण्यवाद है।',
+        ethicsEn: 'Liberation (Apavarga) is the absolute cessation of all pain and rebirth, achieved through true knowledge (Tattva-jnana) of the 16 Padarthas, destroying Mithyajnana (false knowledge) and Doshas (attachment/aversion).',
+        ethicsHi: 'सोलह पदार्थों के तत्त्वज्ञान से मिथ्याज्ञान, दोष और प्रवृत्ति का नाश होकर ‘अपवर्ग’ (समस्त दुःखों की आत्यंतिक निवृत्ति) की प्राप्ति होती है।',
+        quoteEn: '“True knowledge of the sixteen categories leads to the highest good (Nihshreyasa).” — Nyaya Sutra 1.1.1',
+        quoteHi: '“प्रमाण-प्रमेय आदि सोलह पदार्थों के तत्त्वज्ञान से निःश्रेयस (मोक्ष) की प्राप्ति होती है।” — न्यायसूत्र १.१.१'
+      },
+      {
+        id: 'vaisheshika',
+        category: 'astika',
+        tagEn: 'Astika • Shad-Darshana',
+        tagHi: 'आस्तिक • षड्दर्शन',
+        eraEn: 'c. 6th–2nd Century BCE',
+        eraHi: 'लगभग ६ठी–२री श. ई.पू.',
+        titleEn: 'Vaisheshika (Atomistic Pluralism)',
+        titleHi: 'वैशेषिक दर्शन (परमाणुवादी बहुलवाद)',
+        founderEn: 'Maharshi Kanada • Text: Vaisheshika Sutras',
+        founderHi: 'महर्षि कणाद • प्रमुख ग्रंथ: वैशेषिक सूत्र',
+        summaryEn: 'An early naturalistic ontology proposing that the physical universe is composed of eternal, indivisible atoms (Paramanu) categorized systematically into seven Padarthas.',
+        summaryHi: 'प्राचीन भारतीय भौतिक-सत्तामीमांसा, जिसके अनुसार भौतिक जगत् नित्य एवं अविभाज्य परमाणुओं से निर्मित है और संपूर्ण सत्ता को सात पदार्थों में वर्गीकृत किया गया है।',
+        chipsEn: ['Paramanuvada', '7 Padarthas', 'Adrishta', '2 Pramanas'],
+        chipsHi: ['परमाणुवाद', '७ पदार्थ', 'अदृष्ट', '२ प्रमाण'],
+        metaphysicsEn: 'Classifies all reality into 7 Padarthas: Dravya (9 Substances: Earth, Water, Fire, Air, Akasha, Time, Space, Soul, Mind), Guna (24 Qualities), Karma (5 Actions), Samanya (Universal), Vishesha (Particularity), Samavaya (Inherence), and Abhava (Non-existence, added later). Atoms combine via Adrishta (unseen moral law) and Ishvara’s will.',
+        metaphysicsHi: 'संपूर्ण सत्ता को ७ पदार्थों में बाँटता है: द्रव्य (९: पृथ्वी, जल, तेज, वायु, आकाश, काल, दिक्, आत्मा, मन), गुण (२४), कर्म (५), सामान्य, विशेष, समवाय और अभाव। परमाणुओं का संयोग अदृष्ट और ईश्वर की इच्छा से होता है।',
+        epistemologyEn: 'Accepts only 2 independent Pramanas: Pratyaksha (Perception) and Anumana (Inference), subsuming Shabda and Upamana under Anumana.',
+        epistemologyHi: 'केवल २ स्वतंत्र प्रमाण—प्रत्यक्ष और अनुमान—मानता है; शब्द और उपमान को अनुमान के अंतर्गत समाहित करता है।',
+        ethicsEn: 'Dharma is defined as that which brings worldly prosperity (Abhyudaya) and supreme liberation (Nihshreyasa). Knowledge of the similarities and dissimilarities of the Padarthas frees the soul from bondage.',
+        ethicsHi: '“यतोऽभ्युदयनिःश्रेयससिद्धिः स धर्मः”—जिससे लौकिक अभ्युदय और पारमार्थिक निःश्रेयस (मोक्ष) की सिद्धि हो, वही धर्म है।',
+        quoteEn: '“Dharma is that from which results the accomplishment of exaltation (Abhyudaya) and the supreme good (Nihshreyasa).” — Vaisheshika Sutra 1.1.2',
+        quoteHi: '“यतोऽभ्युदयनिःश्रेयससिद्धिः स धर्मः।” — वैशेषिक सूत्र १.१.२'
+      },
+      {
+        id: 'mimamsa',
+        category: 'astika',
+        tagEn: 'Astika • Shad-Darshana',
+        tagHi: 'आस्तिक • षड्दर्शन',
+        eraEn: 'c. 3rd Century BCE',
+        eraHi: 'लगभग ३री शताब्दी ई.पू.',
+        titleEn: 'Purva Mimamsa (Vedic Hermeneutics)',
+        titleHi: 'पूर्व मीमांसा (वैदिक कर्मकांड एवं व्याख्याशास्त्र)',
+        founderEn: 'Maharshi Jaimini • Kumarila Bhatta & Prabhakara',
+        founderHi: 'महर्षि जैमिनी • कुमारिल भट्ट एवं प्रभाकर मिश्र',
+        summaryEn: 'Focused on interpreting Vedic injunctions (Karma-Kanda), philosophy of language, self-validity of knowledge (Svatah-pramanyavada), and ethical duty (Dharma).',
+        summaryHi: 'वेदों के कर्मकांड की विधिवत् व्याख्या, भाषा-दर्शन, ज्ञान के स्वतःप्रामाण्यवाद और कर्तव्य-धर्म (अपूर्व सिद्धांत) पर केंद्रित दर्शन।',
+        chipsEn: ['Dharma', 'Apurva', 'Svatah-Pramanya', '5–6 Pramanas'],
+        chipsHi: ['धर्म जिज्ञासा', 'अपूर्व', 'स्वतःप्रामाण्यवाद', '५–६ प्रमाण'],
+        metaphysicsEn: 'Vedas are eternal and authorless (Apaurusheya). The universe is eternal without a Creator God; moral order is maintained by Apurva—the unseen potency generated by performing Vedic rituals that yields future results.',
+        metaphysicsHi: 'वेद नित्य एवं अपौरुषेय हैं। सृष्टि अनादि है और इसे किसी सृष्टिकर्ता ईश्वर की आवश्यकता नहीं; वैदिक कर्मों से उत्पन्न ‘अपूर्व’ नामक अदृश्य शक्ति फल प्रदान करती है।',
+        epistemologyEn: 'Prabhakara accepts 5 Pramanas (Pratyaksha, Anumana, Upamana, Shabda, Arthapatti); Kumarila Bhatta adds a 6th: Anupalabdhi (non-cognition). Upholds Svatah-pramanyavada: every cognition is intrinsically valid unless contradicted.',
+        epistemologyHi: 'प्रभाकर ५ प्रमाण (प्रत्यक्ष, अनुमान, उपमान, शब्द, अर्थापत्ति) और कुमारिल भट्ट छठा प्रमाण ‘अनुपलब्धि’ मानते हैं। ज्ञान स्वतः प्रामाणिक (स्वतःप्रामाण्यवाद) होता है।',
+        ethicsEn: 'Duty (Dharma) is defined strictly by Vedic commands (Chodana). Later Mimamsakas integrated Moksha alongside Svarga, achieved by performing Nitya-naimittika duties while avoiding Kamya (desire-driven) and Nishiddha (prohibited) actions.',
+        ethicsHi: 'वेद-विहित कर्तव्य ही धर्म है। काम्य एवं निषिद्ध कर्मों का त्याग तथा नित्य-नैमित्तिक कर्मों का निष्काम पालन मोक्ष का मार्ग है।',
+        quoteEn: '“Now, therefore, the inquiry into Dharma.” — Mimamsa Sutra 1.1.1',
+        quoteHi: '“अथातो धर्मजिज्ञासा।” — मीमांसा सूत्र १.१.१'
+      },
+      {
+        id: 'vedanta-core',
+        category: 'astika',
+        tagEn: 'Astika • Shad-Darshana',
+        tagHi: 'आस्तिक • षड्दर्शन',
+        eraEn: 'c. 800 BCE – Present',
+        eraHi: 'लगभग ८०० ई.पू. – वर्तमान',
+        titleEn: 'Uttara Mimamsa / Vedanta',
+        titleHi: 'उत्तर मीमांसा / वेदांत दर्शन',
+        founderEn: 'Badarayana • Prasthanatrayi (Upanishads, Gita, Brahma Sutras)',
+        founderHi: 'महर्षि बादरायण • प्रस्थानत्रयी (उपनिषद्, गीता, ब्रह्मसूत्र)',
+        summaryEn: 'The culmination of Vedic wisdom (Jnana-Kanda), inquiring into Brahman (Ultimate Reality), Atman (Self), and the nature of the cosmos through the Prasthanatrayi.',
+        summaryHi: 'वैदिक ज्ञानकांड की पराकाष्ठा, जो प्रस्थानत्रयी (उपनिषद्, भगवद्गीता, ब्रह्मसूत्र) के आधार पर ब्रह्म, आत्मा और जगत् के परम सत्य का अन्वेषण करती है।',
+        chipsEn: ['Prasthanatrayi', 'Brahman', 'Atman', 'Moksha'],
+        chipsHi: ['प्रस्थानत्रयी', 'ब्रह्म', 'आत्मा', 'मोक्ष'],
+        metaphysicsEn: 'Centers on Brahman—Sat-Chit-Ananda (Existence-Consciousness-Bliss)—as both the material and efficient cause (Abhinna-nimittopadana-karana) of the universe. Branches into Advaita, Vishishtadvaita, Dvaita, Dvaitadvaita, Shuddhadvaita, and Achintya-Bhedabheda.',
+        metaphysicsHi: 'सच्चिदानंद ब्रह्म को जगत् का अभिन्न-निमित्तोपादान कारण मानता है। इसकी प्रमुख शाखाएँ अद्वैत, विशिष्टाद्वैत, द्वैत, द्वैताद्वैत, शुद्धाद्वैत और अचिन्त्य भेदाभेद हैं।',
+        epistemologyEn: 'Most Vedanta schools (especially Advaita) accept 6 Pramanas (same as Bhatta Mimamsa), giving supreme authority to Shruti (Upanishadic testimony) on suprasensuous realities.',
+        epistemologyHi: 'अधिकांश वेदांत शाखाएँ ६ प्रमाण स्वीकार करती हैं तथा अतींद्रिय सत्य (ब्रह्म) के विषय में श्रुति (उपनिषद्) को परम प्रमाण मानती हैं।',
+        ethicsEn: 'Liberation (Moksha) is realized through Sadhana Chatushtaya (discrimination, dispassion, six virtues, longing for freedom), Shravana, Manana, Nididhyasana, Jnana, and Bhakti.',
+        ethicsHi: 'साधन चतुष्टय (विवेक, वैराग्य, षट्संपत्ति, मुमुक्षुत्व), श्रवण-मनन-निदिध्यासन, ज्ञान और भक्ति के माध्यम से मोक्ष की प्राप्ति होती है।',
+        quoteEn: '“Now, therefore, the inquiry into Brahman.” — Brahma Sutra 1.1.1',
+        quoteHi: '“अथातो ब्रह्मजिज्ञासा।” — ब्रह्मसूत्र १.१.१'
+      },
+      {
+        id: 'advaita',
+        category: 'vedanta',
+        tagEn: 'Vedanta • Non-Dualism',
+        tagHi: 'वेदांत • अद्वैतवाद',
+        eraEn: '8th Century CE',
+        eraHi: '८वीं शताब्दी ई.',
+        titleEn: 'Advaita Vedanta (Adi Shankaracharya)',
+        titleHi: 'अद्वैत वेदांत (आदि शंकराचार्य)',
+        founderEn: 'Adi Shankaracharya (788–820 CE) • Gaudapada',
+        founderHi: 'आदि शंकराचार्य • गौड़पादाचार्य',
+        summaryEn: 'Radical non-dualism declaring that Nirguna Brahman alone is ultimately real, the empirical world is an appearance (Maya), and the individual Self (Atman) is identical with Brahman.',
+        summaryHi: 'परम अद्वैतवाद जिसका उद्घोष है कि निर्गुण ब्रह्म ही एकमात्र परम सत्य है, जगत् माया का विवर्त (मिथ्या) है और जीव वास्तव में ब्रह्म से अभिन्न है।',
+        chipsEn: ['Nirguna Brahman', 'Maya', 'Vivartavada', 'Jivanmukti'],
+        chipsHi: ['निर्गुण ब्रह्म', 'माया', 'विवर्तवाद', 'जीवन्मुक्ति'],
+        metaphysicsEn: 'Three levels of reality (Satta-traya): Paramarthika (Absolute — Brahman), Vyavaharika (Empirical — world & Ishvara), and Pratibhasika (Illusory — rope-snake). Vivartavada: world is an apparent transformation, not real modification, of Brahman.',
+        metaphysicsHi: 'सत्ता के तीन स्तर: पारमार्थिक (ब्रह्म), व्यावहारिक (जगत् व ईश्वर) और प्रातिभासिक (रज्जु-सर्प भ्रम)। विवर्तवाद के अनुसार जगत् ब्रह्म का वास्तविक परिवर्तन नहीं, बल्कि अध्यास/विवर्त है।',
+        epistemologyEn: 'Accepts 6 Pramanas (Pratyaksha, Anumana, Upamana, Shabda, Arthapatti, Anupalabdhi). Error is explained via Anirvachaniya-khyati (indescribable as wholly real or unreal).',
+        epistemologyHi: '६ प्रमाण स्वीकार करता है। भ्रम की व्याख्या अनिर्वचनीय-ख्याति से की जाती है (जो न पूर्णतः सत् है और न पूर्णतः असत्)।',
+        ethicsEn: 'Jnana-yoga (Path of Knowledge) directly removes Avidya (ignorance). Supports Jivanmukti—liberation attainable while still alive in the body.',
+        ethicsHi: 'ज्ञानयोग द्वारा अविद्या का नाश होते ही आत्म-साक्षात्कार होता है। अद्वैत वेदांत जीवन्मुक्ति (शरीर में रहते हुए मोक्ष) को स्वीकार करता है।',
+        quoteEn: '“Brahma Satyam Jagat Mithya, Jivo Brahmaiva Naparah — Brahman is real, the world is apparent, the individual soul is none other than Brahman.”',
+        quoteHi: '“ब्रह्म सत्यं जगन्मिथ्या, जीवो ब्रह्मैव नापरः।” — विवेकचूडामणि / वेदांत सार'
+      },
+      {
+        id: 'vishishtadvaita',
+        category: 'vedanta',
+        tagEn: 'Vedanta • Qualified Non-Dualism',
+        tagHi: 'वेदांत • विशिष्टाद्वैत',
+        eraEn: '11th–12th Century CE',
+        eraHi: '११वीं–१२वीं शताब्दी ई.',
+        titleEn: 'Vishishtadvaita (Ramanujacharya)',
+        titleHi: 'विशिष्टाद्वैत वेदांत (रामानुजाचार्य)',
+        founderEn: 'Sri Ramanujacharya (1017–1137 CE) • Text: Sri Bhashya',
+        founderHi: 'श्री रामानुजाचार्य • प्रमुख ग्रंथ: श्रीभाष्य',
+        summaryEn: 'Qualified Non-Dualism teaching that Saguna Brahman (Narayana/Ishvara) is an organic unity containing real souls (Chit) and real matter (Achit) as His body (Sharira-Shariri Bhava).',
+        summaryHi: 'सगुण ब्रह्म (ईश्वर) एक अद्वितीय पूर्ण सत्ता है, जिसमें चेतन जीव (चित्) और जड़ प्रकृति (अचित्) उसके वास्तविक विशेषण/शरीर के रूप में विद्यमान हैं।',
+        chipsEn: ['Saguna Brahman', 'Chit-Achit-Ishvara', 'Bhakti & Prapatti', 'Videhamukti'],
+        chipsHi: ['सगुण ब्रह्म', 'चित्-अचित्-ईश्वर', 'भक्ति एवं प्रपत्ति', 'विदेहमुक्ति'],
+        metaphysicsEn: 'Rejects Shankara’s Maya as illusion; both souls (Chit) and world (Achit) are real and eternally dependent on Ishvara through Aprithak-siddhi (inseparable relation). Follows Brahma-parinamavada.',
+        metaphysicsHi: 'शंकर के मायावाद का खंडन कर जीव और जगत् को सत्य मानता है। ईश्वर और जीव-जगत् का संबंध अपृथक्-सिद्धि (शरीर-शरीरी भाव) है।',
+        epistemologyEn: 'Accepts 3 Pramanas (Pratyaksha, Anumana, Shabda). Upholds Sat-khyati: all cognition apprehends some real element (no pure illusion).',
+        epistemologyHi: '३ प्रमाण (प्रत्यक्ष, अनुमान, शब्द) स्वीकार करता है तथा सत्ख्यातिवाद (प्रत्येक ज्ञान में यथार्थ का अंश) का समर्थन करता है।',
+        ethicsEn: 'Liberation is attained through loving devotion (Bhakti) and total self-surrender (Prapatti), supported by Karma and Jnana. Only Videhamukti (liberation after leaving the body) is accepted, where the soul retains individuality in communion with God.',
+        ethicsHi: 'कर्म और ज्ञान से परिपुष्ट भक्ति तथा शरणागति (प्रपत्ति) मोक्ष के साधन हैं। यह केवल विदेहमुक्ति को मानता है जहाँ जीव ईश्वर के सान्निध्य में अपना अस्तित्व बनाए रखता है।',
+        quoteEn: '“Brahman is qualified by sentient souls and insentient matter as His inseparable body.” — Sri Bhashya',
+        quoteHi: '“चिदचिद्विशिष्टं ब्रह्म — चित् और अचित् से विशिष्ट ब्रह्म ही परम सत्य है।” — श्रीभाष्य'
+      },
+      {
+        id: 'dvaita',
+        category: 'vedanta',
+        tagEn: 'Vedanta • Dualism',
+        tagHi: 'वेदांत • द्वैतवाद',
+        eraEn: '13th Century CE',
+        eraHi: '१३वीं शताब्दी ई.',
+        titleEn: 'Dvaita Vedanta (Madhvacharya)',
+        titleHi: 'द्वैत वेदांत (मध्वाचार्य)',
+        founderEn: 'Sri Madhvacharya (1238–1317 CE) • Tattvavada',
+        founderHi: 'श्री मध्वाचार्य • तत्त्ववाद',
+        summaryEn: 'Theistic realism (Tattvavada) asserting an eternal, real distinction between the Supreme Independent Lord (Vishnu/Ishvara) and dependent souls and matter through Panchabheda.',
+        summaryHi: 'यथार्थवादी तत्त्ववाद, जो स्वतंत्र परमात्मा (ईश्वर) और परतंत्र जीव-जगत् के बीच शाश्वत ‘पंचभेद’ (पाँच मौलिक भेद) की स्थापना करता है।',
+        chipsEn: ['Panchabheda', 'Svatantra & Paratantra', 'Bhakti', 'Tattvavada'],
+        chipsHi: ['पंचभेद', 'स्वतंत्र एवं परतंत्र', 'भक्ति मार्ग', 'तत्त्ववाद'],
+        metaphysicsEn: 'Establishes Panchabheda (Five Eternal Differences): (1) God vs. Soul, (2) God vs. Matter, (3) Soul vs. Soul, (4) Soul vs. Matter, and (5) Matter vs. Matter. God is the sole Svatantra (independent) reality; all else is Paratantra (dependent).',
+        metaphysicsHi: 'पंचभेद: (१) ईश्वर-जीव, (२) ईश्वर-जड़, (३) जीव-जीव, (४) जीव-जड़, तथा (५) जड़-जड़ के बीच नित्य भेद। ईश्वर ही एकमात्र स्वतंत्र तत्त्व है।',
+        epistemologyEn: 'Accepts 3 Pramanas (Pratyaksha, Anumana, Agama) and introduces Sakshi (the intuitive witness-consciousness of the soul) as the infallible guarantor of truth.',
+        epistemologyHi: '३ प्रमाण (प्रत्यक्ष, अनुमान, आगम) तथा आत्मा की निर्भ्रांत ‘साक्षी’ चेतना को सत्य की अंतिम कसौटी मानता है।',
+        ethicsEn: 'Liberation comes solely through divine grace (Prasada) won by pure, selfless devotion (Bhakti) grounded in right knowledge of God’s supremacy.',
+        ethicsHi: 'ईश्वर की सर्वोच्चता के ज्ञान से युक्त निष्काम भक्ति द्वारा प्राप्त ईश्वरीय कृपा (प्रसाद) से ही मोक्ष संभव है।',
+        quoteEn: '“Difference (Bheda) is the very essence of things, not a mere superimposed attribute.” — Madhvacharya',
+        quoteHi: '“भेद ही वस्तु का स्वरूप है, कोई आरोपित गुण नहीं।” — मध्वाचार्य'
+      },
+      {
+        id: 'charvaka',
+        category: 'nastika',
+        tagEn: 'Nastika • Materialism',
+        tagHi: 'नास्तिक • भौतिकवाद',
+        eraEn: 'c. 6th Century BCE',
+        eraHi: 'लगभग ६ठी शताब्दी ई.पू.',
+        titleEn: 'Charvaka / Lokayata',
+        titleHi: 'चार्वाक / लोकायत दर्शन',
+        founderEn: 'Brihaspati • Recorded in Sarva-Darshana-Samgraha',
+        founderHi: 'बृहस्पति • सर्वदर्शनसंग्रह में संकलित',
+        summaryEn: 'Ancient India’s thoroughgoing empiricist and materialist school rejecting the Vedas, God, afterlife, and karma, accepting only direct sensory perception (Pratyaksha).',
+        summaryHi: 'प्राचीन भारत का कट्टर अनुभववादी और भौतिकवादी दर्शन, जो वेद, ईश्वर, पुनर्जन्म और कर्म को अस्वीकार कर केवल प्रत्यक्ष प्रमाण को मानता है।',
+        chipsEn: ['Pratyaksha Only', '4 Elements', 'Dehatmavada', 'Hedonism'],
+        chipsHi: ['केवल प्रत्यक्ष', '४ महाभूत', 'देहात्मवाद', 'सुखवाद'],
+        metaphysicsEn: 'Accepts only 4 elements (Earth, Water, Fire, Air) and rejects Akasha (ether) because it cannot be perceived. Consciousness is merely an emergent byproduct (epiphenomenon) of material combination (Dehatmavada), like intoxicating power in fermented ingredients.',
+        metaphysicsHi: 'केवल ४ महाभूत (पृथ्वी, जल, अग्नि, वायु) स्वीकार करता है और आकाश को अस्वीकार करता है। चेतना शरीर के भौतिक तत्त्वों के संयोग से उत्पन्न एक गुण है (देहात्मवाद), जो मृत्यु के साथ नष्ट हो जाती है।',
+        epistemologyEn: 'Radical empiricism: Pratyaksha (Perception) is the sole valid Pramana. Rejects Anumana (Inference) because Vyapti (universal concomitance) can never be exhaustively observed, and rejects Shabda (Vedic authority).',
+        epistemologyHi: 'केवल प्रत्यक्ष को प्रमाण मानता है। अनुमान का खंडन करता है क्योंकि व्याप्ति (सार्वभौम संबंध) का पूर्ण निरीक्षण असंभव है।',
+        ethicsEn: 'Rejects Dharma and Moksha among the four Purusharthas, affirming Artha (wealth) and Kama (refined sensory pleasure) as the practical goals of this single earthly life.',
+        ethicsHi: 'चार पुरुषार्थों में से धर्म और मोक्ष को अस्वीकार कर अर्थ और काम (लौकिक सुख) को जीवन का लक्ष्य मानता है।',
+        quoteEn: '“Pratyaksham Eva Pramanam — Direct perception alone is the valid source of knowledge.”',
+        quoteHi: '“प्रत्यक्षमेव प्रमाणम् — केवल प्रत्यक्ष ही प्रमाण है।”'
+      },
+      {
+        id: 'buddhism',
+        category: 'nastika',
+        tagEn: 'Nastika • Shramana',
+        tagHi: 'नास्तिक • श्रमण परंपरा',
+        eraEn: 'c. 563–483 BCE',
+        eraHi: 'लगभग ५६३–४८३ ई.पू.',
+        titleEn: 'Buddhism (Bauddha Darshana)',
+        titleHi: 'बौद्ध दर्शन',
+        founderEn: 'Gautama Buddha • Tripitaka & Four Philosophical Schools',
+        founderHi: 'गौतम बुद्ध • त्रिपिटक एवं चार प्रमुख संप्रदाय',
+        summaryEn: 'A profound analytical and ethical philosophy centered on the Four Noble Truths, Dependent Origination (Pratityasamutpada), Impermanence (Anitya), and Non-Self (Anatman).',
+        summaryHi: 'चार आर्यसत्य, प्रतीत्यसमुत्पाद (कार्य-कारण सिद्धांत), क्षणिकवाद (अनित्यवाद) और अनात्मवाद पर आधारित गहन विश्लेषणात्मक एवं नैतिक दर्शन।',
+        chipsEn: ['4 Noble Truths', 'Pratityasamutpada', 'Anatmavada', 'Nirvana'],
+        chipsHi: ['चार आर्यसत्य', 'प्रतीत्यसमुत्पाद', 'अनात्मवाद', 'निर्वाण'],
+        metaphysicsEn: 'Everything exists in interdependent flux (Pratityasamutpada & Kshanikavada). Rejects an eternal unchanging soul (Anatmavada); the person is a dynamic stream of five aggregates (Panchaskandha). Four classical schools: Vaibhashika (Direct Realism), Sautrantika (Representationalism), Yogachara/Vijnanavada (Idealism), and Madhyamaka/Shunyavada (Nagarjuna’s Emptiness).',
+        metaphysicsHi: 'समस्त वस्तुएँ कार्य-कारण से परस्पर आश्रित और क्षणिक हैं। स्थायी आत्मा का निषेध (अनात्मवाद) कर व्यक्ति को पंचस्कंधों का प्रवाह मानता है। चार संप्रदाय: वैभाषिक, सौत्रांतिक, योगाचार (विज्ञानवाद) और माध्यमिक (नागार्जुन का शून्यवाद)।',
+        epistemologyEn: 'Accepts 2 Pramanas (Dignaga & Dharmakirti): Pratyaksha (pure, concept-free sensation) and Anumana (inference). Truth is tested by Arthakriyakaritva (pragmatic causal efficacy).',
+        epistemologyHi: 'दिङ्नाग और धर्मकीर्ति के अनुसार २ प्रमाण: प्रत्यक्ष (कल्पनापोढ़) और अनुमान। सत्य की कसौटी ‘अर्थक्रियाकारित्व’ (व्यावहारिक उपयोगिता) है।',
+        ethicsEn: 'The Noble Eightfold Path (Ashtangika Marga) structured around Shila (ethics), Samadhi (concentration), and Prajna (wisdom), following the Middle Way (Madhyama Pratipad) to extinguish craving (Trishna) and attain Nirvana.',
+        ethicsHi: 'शील, समाधि और प्रज्ञा में वर्गीकृत आष्टांगिक मार्ग एवं मध्यम प्रतिपदा द्वारा तृष्णा का क्षय कर निर्वाण की प्राप्ति।',
+        quoteEn: '“Appo Deepo Bhava — Be a lamp unto yourself.” — Mahaparinibbana Sutta',
+        quoteHi: '“अप्प दीपो भव — अपना दीपक स्वयं बनो।” — महापरिनिब्बान सुत्त'
+      },
+      {
+        id: 'jainism',
+        category: 'nastika',
+        tagEn: 'Nastika • Shramana',
+        tagHi: 'नास्तिक • श्रमण परंपरा',
+        eraEn: 'c. 599–527 BCE (24 Tirthankaras)',
+        eraHi: 'लगभग ५९९–५२७ ई.पू.',
+        titleEn: 'Jainism (Jaina Darshana)',
+        titleHi: 'जैन दर्शन',
+        founderEn: 'Vardhamana Mahavira (24th Tirthankara) • Umasvati (Tattvartha Sutra)',
+        founderHi: 'भगवान महावीर (२४वें तीर्थंकर) • उमास्वाति (तत्त्वार्थसूत्र)',
+        summaryEn: 'A pluralistic realism celebrated for its epistemology of intellectual humility—Anekantavada (many-sided reality) and Syadvada (sevenfold conditional predication)—and supreme ethic of Ahimsa.',
+        summaryHi: 'बहुलवादी यथार्थवाद, जो अपनी अद्वितीय ज्ञानमीमांसा—अनेकांतवाद एवं स्याद्वाद (सप्तभंगी नय)—और परम अहिंसा के नैतिक सिद्धांत के लिए प्रसिद्ध है।',
+        chipsEn: ['Anekantavada', 'Syadvada', 'Triratna', 'Ahimsa'],
+        chipsHi: ['अनेकांतवाद', 'स्याद्वाद', 'त्रिरत्न', 'अहिंसा'],
+        metaphysicsEn: 'Divides reality into Jiva (infinite conscious souls) and Ajiva (Pudgala/matter, Dharma/motion, Adharma/rest, Akasha/space, Kala/time). Karma is subtle material particles adhering to the soul; rejects a Creator God.',
+        metaphysicsHi: 'सत्ता को जीव (अनंत चेतन आत्माएँ) और अजीव (पुद्गल, धर्म, अधर्म, आकाश, काल) में विभाजित करता है। कर्म को सूक्ष्म भौतिक पुद्गल कण मानता है तथा सृष्टिकर्ता ईश्वर को अस्वीकार करता है।',
+        epistemologyEn: 'Anekantavada holds that reality has infinite facets; Nayavada studies partial standpoints; Syadvada (Saptabhangi Naya) expresses conditional truth (“in a certain respect, it is / is not / indescribable...”). Five kinds of knowledge: Mati, Shruta, Avadhi, Manahparyaya, and Kevala-jnana.',
+        epistemologyHi: 'अनेकांतवाद के अनुसार सत्य बहुआयामी है; स्याद्वाद (सप्तभंगी नय) सापेक्ष कथनों की प्रणाली है। ज्ञान के पाँच प्रकार: मति, श्रुत, अवधि, मनःपर्याय और केवलज्ञान।',
+        ethicsEn: 'Liberation (Kaivalya) is attained through Triratna (Samyak Darshana, Samyak Jnana, Samyak Charitra) and the Five Great Vows (Panchamahavrata): Ahimsa, Satya, Asteya, Brahmacharya, and Aparigraha.',
+        ethicsHi: 'त्रिरत्न (सम्यक् दर्शन, सम्यक् ज्ञान, सम्यक् चारित्र) तथा पंचमहाव्रत (अहिंसा, सत्य, अस्तेय, ब्रह्मचर्य, अपरिग्रह) के पालन से कर्म-निर्जरा और कैवल्य की सिद्धि।',
+        quoteEn: '“Ahimsa Paramo Dharmah • Parasparopagraho Jivanam — Souls render service to one another.” — Tattvartha Sutra 5.21',
+        quoteHi: '“परस्परोपग्रहो जीवानाम् — सभी जीव परस्पर एक-दूसरे के उपकारक हैं।” — तत्त्वार्थसूत्र ५.२१'
+      }
+    ];
+
+    const WESTERN_SCHOOLS = [
+      {
+        id: 'presocratics',
+        category: 'ancient',
+        tagEn: 'Ancient • 6th–5th C. BCE',
+        tagHi: 'प्राचीन • ६ठी–५वीं श. ई.पू.',
+        eraEn: 'c. 600–450 BCE',
+        eraHi: 'लगभग ६००–४५० ई.पू.',
+        titleEn: 'Pre-Socratic Natural Philosophy',
+        titleHi: 'सुकरात-पूर्व प्रकृति-दर्शन',
+        founderEn: 'Thales, Heraclitus, Parmenides, Pythagoras, Democritus',
+        founderHi: 'थेल्स, हेराक्लाइटस, पारमेनाइड्स, पाइथागोरस, डेमोक्रिटस',
+        summaryEn: 'The birth of Western rational inquiry, shifting from mythos to logos by seeking the fundamental cosmic principle (Arche) behind change and permanence.',
+        summaryHi: 'मिथक (Mythos) से तर्क (Logos) की ओर प्रस्थान करते हुए सृष्टि के मूल तत्त्व (Arche), परिवर्तन और स्थायित्व की खोज।',
+        chipsEn: ['Arche & Logos', 'Flux vs. Being', 'Atomism'],
+        chipsHi: ['मूल तत्त्व (Arche)', 'प्रवाह बनाम सत्ता', 'परमाणुवाद'],
+        metaphysicsEn: 'Thales proposed Water as the Arche; Pythagoras saw reality as mathematical harmony; Heraclitus argued everything is in perpetual flux governed by Logos; Parmenides countered that Being is one, eternal, and unchanging; Democritus posited indivisible atoms moving in the void.',
+        metaphysicsHi: 'थेल्स ने जल को मूल तत्त्व माना; पाइथागोरस ने संख्याओं में सामंजस्य देखा; हेराक्लाइटस ने निरंतर परिवर्तन (Flux) और लोगोस का सिद्धांत दिया; पारमेनाइड्स ने ‘सत्’ को एक एवं अपरिवर्तनशील कहा; डेमोक्रिटस ने परमाणुवाद प्रस्तुत किया।',
+        epistemologyEn: 'Introduced the enduring split between sensory observation (experience of change) and pure reason (Parmenides’ Way of Truth).',
+        epistemologyHi: 'इंद्रिय-अनुभव (परिवर्तनशील जगत्) और शुद्ध बुद्धि (पारमेनाइड्स का सत्य-मार्ग) के बीच मौलिक विभाजन की नींव रखी।',
+        ethicsEn: 'Laid the groundwork for living in harmony with cosmic order (Logos) and rational self-governance rather than superstition.',
+        ethicsHi: 'अंधविश्वास के स्थान पर ब्रह्मांडीय व्यवस्था (Logos) और विवेक के अनुरूप जीवन जीने का आधार तैयार किया।',
+        quoteEn: '“No man ever steps in the same river twice.” — Heraclitus',
+        quoteHi: '“कोई भी व्यक्ति एक ही नदी में दो बार कदम नहीं रख सकता।” — हेराक्लाइटस'
+      },
+      {
+        id: 'socrates',
+        category: 'ancient',
+        tagEn: 'Ancient • Classical Athens',
+        tagHi: 'प्राचीन • क्लासिकल एथेंस',
+        eraEn: '470–399 BCE',
+        eraHi: '४७०–३९९ ई.पू.',
+        titleEn: 'Socrates & The Socratic Method',
+        titleHi: 'सुकरात एवं सुकराती पद्धति',
+        founderEn: 'Socrates (preserved in Plato’s early dialogues)',
+        founderHi: 'सुकरात (प्लेटो के प्रारंभिक संवादों में संकलित)',
+        summaryEn: 'Turned philosophy from cosmology to human ethics, pioneering dialectical questioning (Elenchus) to expose false certainty and pursue moral virtue.',
+        summaryHi: 'दर्शन को ब्रह्मांड-विद्या से मानव-नैतिकता की ओर मोड़ा और संवादात्मक प्रश्नोत्तरी (Elenchus) द्वारा सत्य व सद्गुण की खोज की।',
+        chipsEn: ['Elenchus', 'Virtue = Knowledge', 'Self-Examination'],
+        chipsHi: ['द्वंद्वात्मक प्रश्नोत्तरी', 'सद्गुण ही ज्ञान है', 'आत्म-परीक्षण'],
+        metaphysicsEn: 'Focused less on physical cosmology and more on the care of the soul (Psyche) as the seat of moral character and rational identity.',
+        metaphysicsHi: 'भौतिक जगत् की अपेक्षा आत्मा (Psyche) के नैतिक उत्कर्ष और विवेकपूर्ण स्वरूप को केंद्र में रखा।',
+        epistemologyEn: 'Socratic Irony and Maieutics (intellectual midwifery): admitting ignorance (“I know that I know nothing”) clears away dogmatism so universal definitions of justice, courage, and piety can emerge.',
+        epistemologyHi: 'सुकराती विडंबना और धात्री-विद्या (Maieutics): अपनी अज्ञानता को स्वीकार कर प्रश्नोत्तरी के माध्यम से न्याय, साहस और सद्गुण की सार्वभौम परिभाषाएँ खोजना।',
+        ethicsEn: 'Ethical Intellectualism: Virtue is Knowledge; no one does evil knowingly (wrongdoing stems from ignorance of the true good). Better to suffer injustice than to commit it.',
+        ethicsHi: 'नैतिक बौद्धिकवाद: सद्गुण ही ज्ञान है; कोई भी जानबूझकर बुराई नहीं करता। अन्याय करने से बेहतर अन्याय सहना है।',
+        quoteEn: '“The unexamined life is not worth living.” — Apology 38a',
+        quoteHi: '“अपरिशीलित (बिना आत्म-परीक्षण का) जीवन जीने योग्य नहीं है।” — अपोलॉजी ३८a'
+      },
+      {
+        id: 'plato',
+        category: 'ancient',
+        tagEn: 'Ancient • Idealism',
+        tagHi: 'प्राचीन • प्रत्ययवाद',
+        eraEn: '428–348 BCE',
+        eraHi: '४२८–३४८ ई.पू.',
+        titleEn: 'Plato (Theory of Forms)',
+        titleHi: 'प्लेटो (प्रत्यय सिद्धांत / आदर्शवाद)',
+        founderEn: 'Plato • Texts: The Republic, Phaedo, Symposium, Timaeus',
+        founderHi: 'प्लेटो • प्रमुख ग्रंथ: द रिपब्लिक, फीडो, सिंपोजियम',
+        summaryEn: 'Founded the Academy in Athens and formulated the Theory of Forms—distinguishing the changing sensible world from eternal, perfect intelligible Forms crowned by the Form of the Good.',
+        summaryHi: 'एथेंस में ‘अकादमी’ की स्थापना की और प्रत्यय सिद्धांत प्रस्तुत किया—जहाँ परिवर्तनशील भौतिक जगत् के परे नित्य एवं पूर्ण प्रत्यय (Forms) विद्यमान हैं।',
+        chipsEn: ['Theory of Forms', 'Allegory of Cave', 'Philosopher-King'],
+        chipsHi: ['प्रत्यय सिद्धांत', 'गुफा का रूपक', 'दार्शनिक राजा'],
+        metaphysicsEn: 'Two-world dualism: the Sensible Realm (shadows, particulars, becoming) vs. the Intelligible Realm of immutable Forms/Ideas (Justice, Beauty, Good). The soul is immortal and tripartite: Reason, Spirit, and Appetite.',
+        metaphysicsHi: 'द्वि-जगत् सिद्धांत: परिवर्तनशील इंद्रिय-जगत् बनाम नित्य एवं पूर्ण प्रत्यय-जगत्। आत्मा अमर और त्रि-अंगी (विवेक, साहस, क्षुधा) है।',
+        epistemologyEn: 'Divided Line & Allegory of the Cave: distinguishes Doxa (opinion based on senses) from Episteme (true rational knowledge of Forms). Learning is Anamnesis (recollection of innate knowledge).',
+        epistemologyHi: 'गुफा का रूपक एवं विभाजित रेखा: इंद्रियजन्य मत (Doxa) और तर्कसिद्ध ज्ञान (Episteme) में भेद। ज्ञान आत्मा का पूर्व-स्मरण (Anamnesis) है।',
+        ethicsEn: 'Justice in the soul and the state arises when Reason governs Spirit and Appetite harmoniously. Advocated governance by wise Philosopher-Kings in The Republic.',
+        ethicsHi: 'जब विवेक, साहस और क्षुधा पर संतुलित शासन करता है, तब व्यक्ति और राज्य दोनों में न्याय (Justice) स्थापित होता है।',
+        quoteEn: '“Philosophy begins in wonder.” — Theaetetus 155d',
+        quoteHi: '“दर्शन का आरंभ विस्मय (आश्चर्य) से होता है।” — थिएटेटस १५५d'
+      },
+      {
+        id: 'aristotle',
+        category: 'ancient',
+        tagEn: 'Ancient • Realism & Logic',
+        tagHi: 'प्राचीन • यथार्थवाद एवं तर्कशास्त्र',
+        eraEn: '384–322 BCE',
+        eraHi: '३८४–३२२ ई.पू.',
+        titleEn: 'Aristotle (Hylomorphism & Virtue Ethics)',
+        titleHi: 'अरस्तू (तर्कशास्त्र एवं सद्गुण नीतिशास्त्र)',
+        founderEn: 'Aristotle • Texts: Metaphysics, Organon, Nicomachean Ethics',
+        founderHi: 'अरस्तू • ग्रंथ: मेटाफिजिक्स, ऑर्गनन, निकोमैशियन एथिक्स',
+        summaryEn: 'Systematized formal deductive logic (syllogism), biology, metaphysics, and ethics—bringing Plato’s Forms down into concrete physical substances.',
+        summaryHi: 'निगमनात्मक तर्कशास्त्र (न्यायवाक्य), तत्त्वमीमांसा, जीवविज्ञान और नीतिशास्त्र को व्यवस्थित किया—प्लेटो के प्रत्ययों को भौतिक वस्तुओं के भीतर ही स्थापित किया।',
+        chipsEn: ['Four Causes', 'Syllogism', 'Golden Mean', 'Eudaimonia'],
+        chipsHi: ['चार कारण', 'न्यायवाक्य', 'स्वर्णिम मध्यम मार्ग', 'यूडेमोनिया'],
+        metaphysicsEn: 'Hylomorphism: every concrete substance is a unity of Matter (potentiality) and Form (actuality). Explains change via Four Causes: Material, Formal, Efficient, and Final (Teleology), culminating in the Unmoved Mover.',
+        metaphysicsHi: 'द्रव्य-आकारवाद (Hylomorphism): प्रत्येक वस्तु द्रव्य (संभावना) और आकार (वास्तविकता) का संयोग है। चार कारण: उपादान, आकारिक, निमित्त और प्रयोजन कारण; तथा अचल चालक (Unmoved Mover)।',
+        epistemologyEn: 'Empirical-rational synthesis: knowledge starts with sense perception and ascends through induction to universal principles, structured via categorical syllogistic logic in the Organon.',
+        epistemologyHi: 'ज्ञान इंद्रिय-अनुभव से आरंभ होकर आगमन और निगमन (तर्कवाक्य) द्वारा सार्वभौम सिद्धांतों तक पहुँचता है।',
+        ethicsEn: 'Teleological Virtue Ethics: the highest human good is Eudaimonia (human flourishing) achieved by cultivating moral virtues as the Golden Mean between excess and deficiency through practical wisdom (Phronesis).',
+        ethicsHi: 'सद्गुण नीतिशास्त्र: मानव जीवन का परम लक्ष्य ‘यूडेमोनिया’ (समग्र उत्कर्ष) है, जो अति और न्यूनता के बीच ‘स्वर्णिम मध्यम मार्ग’ (Golden Mean) और व्यावहारिक विवेक से प्राप्त होता है।',
+        quoteEn: '“We are what we repeatedly do. Excellence, then, is not an act, but a habit.” — Nicomachean Ethics (paraphrase of Book II)',
+        quoteHi: '“उत्कृष्टता कोई एकल कार्य नहीं, बल्कि निरंतर अभ्यास से निर्मित स्वभाव है।” — निकोमैशियन एथिक्स'
+      },
+      {
+        id: 'hellenistic',
+        category: 'ancient',
+        tagEn: 'Ancient • Hellenistic Era',
+        tagHi: 'प्राचीन • हेलेनिस्टिक युग',
+        eraEn: 'c. 300 BCE – 200 CE',
+        eraHi: 'लगभग ३०० ई.पू. – २०० ई.',
+        titleEn: 'Stoicism, Epicureanism & Skepticism',
+        titleHi: 'स्टोइकवाद, एपिक्यूरियनवाद एवं संशयवाद',
+        founderEn: 'Zeno, Epictetus, Marcus Aurelius • Epicurus • Pyrrho',
+        founderHi: 'ज़ीना, एपिक्टेटस, मार्कस ऑरेलियस • एपिक्यूरस • पाइरो',
+        summaryEn: 'Practical philosophies of life aimed at inner tranquility (Ataraxia) and resilience amid political upheaval.',
+        summaryHi: 'राजनीतिक अस्थिरता के युग में मानसिक शांति (Ataraxia), आत्मसंयम और संतुलित जीवन की कला सिखाने वाले व्यावहारिक दर्शन।',
+        chipsEn: ['Stoic Virtue', 'Ataraxia', 'Dichotomy of Control'],
+        chipsHi: ['स्टोइक सद्गुण', 'मानसिक शांति', 'नियंत्रण का विवेक'],
+        metaphysicsEn: 'Stoics viewed the cosmos as a rational, living organism permeated by Logos (divine reason); Epicureans embraced Democritean atomism to free humans from fear of gods and death.',
+        metaphysicsHi: 'स्टोइक दार्शनिकों ने ब्रह्मांड को विवेकपूर्ण ‘लोगोस’ से व्याप्त माना; एपिक्यूरियनवाद ने परमाणुवाद अपनाकर मृत्यु और देवताओं के भय से मुक्ति दिलाई।',
+        epistemologyEn: 'Stoics trusted clear cognitive impressions (Katalepsis); Epicureans grounded knowledge in sensations; Pyrrhonian Skeptics practiced Epoche (suspension of judgment) to attain calm.',
+        epistemologyHi: 'स्टोइक स्पष्ट बोध को, एपिक्यूरियन इंद्रिय-संवेदना को और संशयवादी निर्णय के स्थगन (Epoche) को शांति का मार्ग मानते हैं।',
+        ethicsEn: 'Stoics: Virtue is the sole good; distinguish what is within your control (thoughts, choices) from what is not. Epicureans: Moderate pleasure—defined as freedom from bodily pain (Aponia) and mental anxiety (Ataraxia)—is the highest good.',
+        ethicsHi: 'स्टोइक: जो अपने नियंत्रण में है उस पर ध्यान दें और सद्गुण का पालन करें। एपिक्यूरियन: शारीरिक पीड़ा और मानसिक अशांति से मुक्ति ही सच्चा सुख है।',
+        quoteEn: '“You have power over your mind — not outside events. Realize this, and you will find strength.” — Marcus Aurelius',
+        quoteHi: '“तुम्हारा नियंत्रण अपने मन पर है, बाहरी घटनाओं पर नहीं—यह समझते ही तुम शक्ति पा लोगे।” — मार्कस ऑरेलियस'
+      },
+      {
+        id: 'medieval',
+        category: 'medieval',
+        tagEn: 'Medieval • Scholasticism',
+        tagHi: 'मध्यकालीन • पांडित्यवाद',
+        eraEn: '4th – 14th Century CE',
+        eraHi: '४थी – १४वीं शताब्दी ई.',
+        titleEn: 'Medieval Philosophy (Augustine & Aquinas)',
+        titleHi: 'मध्यकालीन दर्शन (ऑगस्टाइन एवं एक्विनास)',
+        founderEn: 'St. Augustine, St. Anselm, Ibn Sina, Ibn Rushd, St. Thomas Aquinas',
+        founderHi: 'सेंट ऑगस्टाइन, एंसेल्म, इब्न सीना, सेंट थॉमस एक्विनास',
+        summaryEn: 'The grand synthesis of classical Greek reason (Plato & Aristotle) with monotheistic theology, exploring faith and reason, universals, and rational proofs of God.',
+        summaryHi: 'प्राचीन यूनानी तर्क (प्लेटो व अरस्तू) और एकेश्वरवादी धर्मशास्त्र का समन्वय—आस्था एवं बुद्धि के संबंध, सामान्यों की समस्या और ईश्वर-सिद्धि के तर्क।',
+        chipsEn: ['Faith & Reason', 'Five Ways', 'Natural Law', 'Universals'],
+        chipsHi: ['आस्था एवं बुद्धि', 'पंच-मार्ग प्रमाण', 'प्राकृतिक नियम'],
+        metaphysicsEn: 'Augustine adapted Neoplatonism (evil as privation of good); Aquinas synthesized Aristotelian metaphysics, distinguishing Essence from Existence—God alone is Pure Act (Actus Purus) whose essence is existence.',
+        metaphysicsHi: 'ऑगस्टाइन ने नव-प्लेटोवाद को अपनाया (बुराई अच्छाई का अभाव है); एक्विनास ने अरस्तू के आधार पर ईश्वर को ‘शुद्ध सक्रियता’ (Actus Purus) सिद्ध किया।',
+        epistemologyEn: 'Harmony of Revelation and Reason: Aquinas held that natural reason demonstrates preambles of faith (e.g., the Five Ways—motion, causation, contingency, gradation, design), while revelation illuminates higher mysteries.',
+        epistemologyHi: 'तर्क और ईश्वरीय ज्ञान में सामंजस्य: एक्विनास ने गति, कारणता, सापेक्षता, उत्कर्ष और प्रयोजन पर आधारित ईश्वर-सिद्धि के ‘पाँच मार्ग’ (Five Ways) दिए।',
+        ethicsEn: 'Natural Law Theory: human reason discerns universal moral law rooted in Eternal Law, orienting humans toward virtue and beatitude.',
+        ethicsHi: 'प्राकृतिक नियम सिद्धांत (Natural Law): मानव बुद्धि शाश्वत नियम में निहित सार्वभौम नैतिक नियमों को पहचान सकती है।',
+        quoteEn: '“Grace does not destroy nature, but perfects it.” — Thomas Aquinas, Summa Theologiae',
+        quoteHi: '“ईश्वरीय कृपा प्रकृति को नष्ट नहीं करती, बल्कि उसे पूर्णता प्रदान करती है।” — थॉमस एक्विनास'
+      },
+      {
+        id: 'rationalism',
+        category: 'modern',
+        tagEn: 'Modern • 17th Century',
+        tagHi: 'आधुनिक • १७वीं शताब्दी',
+        eraEn: '1600–1716 CE',
+        eraHi: '१६००–१७१६ ई.',
+        titleEn: 'Continental Rationalism',
+        titleHi: 'महाद्वीपीय बुद्धिवाद',
+        founderEn: 'René Descartes, Baruch Spinoza, G.W. Leibniz',
+        founderHi: 'रेने देकार्त, बारूख स्पिनोज़ा, जी.डब्ल्यू. लाइबनिज़',
+        summaryEn: 'Asserts that pure reason and innate ideas—modeled on mathematical deduction—are the primary foundation of certain knowledge.',
+        summaryHi: 'यह सिद्धांत कि शुद्ध बुद्धि (Reason) और जन्मजात प्रत्यय—गणितीय निगमन की भाँति—निश्चित एवं सार्वभौम ज्ञान के प्रमुख आधार हैं।',
+        chipsEn: ['Cogito Ergo Sum', 'Dualism vs. Monism', 'Monadology'],
+        chipsHi: ['कोगिटो एर्गो सम', 'द्वैत बनाम एकत्ववाद', 'चिदणुवाद'],
+        metaphysicsEn: 'Descartes proposed Substance Dualism (Res Cogitans / Mind vs. Res Extensa / Matter); Spinoza argued for strict Pantheistic Monism (Deus sive Natura — God or Nature is one infinite substance); Leibniz posited infinite non-interacting spiritual units called Monads coordinated by Pre-established Harmony.',
+        metaphysicsHi: 'देकार्त ने मन-शरीर द्वैतवाद दिया; स्पिनोज़ा ने सर्वेश्वरवादी एकत्ववाद (ईश्वर या प्रकृति एक ही अनंत द्रव्य है) प्रतिपादित किया; लाइबनिज़ ने ‘मोनाड’ (चिदणु) और पूर्व-स्थापित सामंजस्य का सिद्धांत दिया।',
+        epistemologyEn: 'Descartes’ Methodic Doubt strips away sensory uncertainty to reach the indubitable foundation: “Cogito, ergo sum” (I think, therefore I am), building knowledge via clear and distinct innate ideas.',
+        epistemologyHi: 'देकार्त की संशय-पद्धति समस्त इंद्रिय-संदेहों को हटाकर ‘मैं सोचता हूँ, अतः मैं हूँ’ के असंदिग्ध सत्य और स्पष्ट-विविक्त प्रत्ययों पर ज्ञान का निर्माण करती है।',
+        ethicsEn: 'Spinoza’s Ethics teaches freedom through rational understanding of necessity and intellectual love of God (Amor Dei Intellectualis).',
+        ethicsHi: 'स्पिनोज़ा के अनुसार भावनाओं की दासता से मुक्ति विवेकपूर्ण बोध और ईश्वर के प्रति बौद्धिक प्रेम (Amor Dei Intellectualis) से मिलती है।',
+        quoteEn: '“Cogito, ergo sum — I think, therefore I am.” — René Descartes',
+        quoteHi: '“कोगिटो एर्गो सम — मैं चिंतन करता हूँ, इसलिए मेरा अस्तित्व है।” — रेने देकार्त'
+      },
+      {
+        id: 'empiricism',
+        category: 'modern',
+        tagEn: 'Modern • 17th–18th Century',
+        tagHi: 'आधुनिक • १७वीं–१८वीं शताब्दी',
+        eraEn: '1632–1776 CE',
+        eraHi: '१६३२–१७७६ ई.',
+        titleEn: 'British Empiricism',
+        titleHi: 'ब्रिटिश अनुभववाद',
+        founderEn: 'John Locke, George Berkeley, David Hume',
+        founderHi: 'जॉन लॉक, जॉर्ज बर्कले, डेविड ह्यूम',
+        summaryEn: 'Challenges innate ideas by arguing that all human knowledge originates in sensory experience, culminating in Hume’s radical critique of causality and the self.',
+        summaryHi: 'जन्मजात प्रत्ययों का खंडन करते हुए यह स्थापित करता है कि समस्त ज्ञान का स्रोत इंद्रिय-अनुभव है—जो ह्यूम के कारणता और आत्मा-संबंधी संशयवाद में परिणत होता है।',
+        chipsEn: ['Tabula Rasa', 'Esse est Percipi', 'Problem of Induction'],
+        chipsHi: ['कोरी स्लेट', 'दृष्टि-सृष्टिवाद', 'आगमन की समस्या'],
+        metaphysicsEn: 'Locke distinguished primary (objective) and secondary (subjective) qualities; Berkeley eliminated matter altogether via Subjective Idealism (“To be is to be perceived”); Hume reduced the “self” to a fluid bundle of perceptions (Bundle Theory).',
+        metaphysicsHi: 'लॉक ने प्राथमिक व गौण गुणों में भेद किया; बर्कले ने जड़ द्रव्य का निषेध कर आत्मनिष्ठ प्रत्ययवाद दिया (“सत्ता का अर्थ प्रत्यक्षीकृत होना है”); ह्यूम ने आत्मा को केवल संवेदनाओं का पुंज (Bundle Theory) कहा।',
+        epistemologyEn: 'Locke viewed the mind at birth as a Tabula Rasa (blank slate) written upon by sensation and reflection. Hume divided knowledge into Relations of Ideas and Matters of Fact, showing that causality is psychological habit, not logical necessity.',
+        epistemologyHi: 'लॉक के अनुसार जन्म के समय मन एक कोरी स्लेट (Tabula Rasa) है। ह्यूम ने सिद्ध किया कि कारण-कार्य संबंध तार्किक अनिवार्यता नहीं, बल्कि मानसिक आदत (Custom) है।',
+        ethicsEn: 'Locke pioneered natural rights (life, liberty, property) and social contract theory; Hume grounded morality in human sympathy and moral sentiment rather than pure reason.',
+        ethicsHi: 'लॉक ने प्राकृतिक अधिकारों और सामाजिक समझौते का सिद्धांत दिया; ह्यूम ने नैतिकता का आधार शुद्ध तर्क के बजाय सहानुभूति और नैतिक भावना को माना।',
+        quoteEn: '“Reason is, and ought only to be the slave of the passions.” — David Hume',
+        quoteHi: '“बुद्धि केवल भावनाओं की सेविका है और उसे वैसा ही होना चाहिए।” — डेविड ह्यूम'
+      },
+      {
+        id: 'german-idealism',
+        category: 'modern',
+        tagEn: 'Modern • Enlightenment & Idealism',
+        tagHi: 'आधुनिक • प्रबोधन एवं जर्मन प्रत्ययवाद',
+        eraEn: '1724–1831 CE',
+        eraHi: '१७२४–१८३१ ई.',
+        titleEn: 'Kant & Hegelian Idealism',
+        titleHi: 'कांट का समीक्षावाद एवं हेगेल का प्रत्ययवाद',
+        founderEn: 'Immanuel Kant, G.W.F. Hegel',
+        founderHi: 'इमैनुएल कांट, जी.डब्ल्यू.एफ. हेगेल',
+        summaryEn: 'Kant’s Copernican Revolution synthesized Rationalism and Empiricism while creating deontological ethics; Hegel unfolded history as the dialectical self-realization of Absolute Spirit.',
+        summaryHi: 'कांट की कोपरनिकन क्रांति ने बुद्धिवाद और अनुभववाद का समन्वय कर कर्तव्यवादी नीतिशास्त्र दिया; हेगेल ने इतिहास को परम चेतना (Absolute Spirit) के द्वंद्वात्मक विकास के रूप में देखा।',
+        chipsEn: ['Synthetic A Priori', 'Categorical Imperative', 'Dialectics'],
+        chipsHi: ['संश्लेषात्मक प्रागनुभविक', 'निरपेक्ष आदेश', 'द्वंद्ववाद'],
+        metaphysicsEn: 'Kant distinguished Phenomena (things as structured by space, time, and 12 categories of the mind) from Noumena (things-in-themselves, unknowable theoretically). Hegel overcame this divide via Absolute Idealism: Reality is rational and evolves through Dialectics (Thesis → Antithesis → Synthesis).',
+        metaphysicsHi: 'कांट ने संवृति-जगत् (Phenomena) और परमार्थ सत्ता (Noumena—अज्ञेय) में भेद किया। हेगेल ने निरपेक्ष प्रत्ययवाद द्वारा इस भेद को समाप्त किया: वास्तविकता बौद्धिक है और वाद-प्रतिवाद-संवाद के द्वंद्व से विकसित होती है।',
+        epistemologyEn: 'Kant: “Thoughts without content are empty, intuitions without concepts are blind.” Valid scientific knowledge consists of Synthetic A Priori judgments.',
+        epistemologyHi: 'कांट: “अंतर्वस्तु के बिना विचार रिक्त हैं और संप्रत्ययों के बिना अनुभव अंधे हैं।” वैज्ञानिक ज्ञान संश्लेषात्मक प्रागनुभविक (Synthetic A Priori) निर्णयों पर आधारित है।',
+        ethicsEn: 'Kant’s Deontology: act solely from duty according to the Categorical Imperative—universalize your maxim and always treat humanity as an end in itself, never merely as a means.',
+        ethicsHi: 'कांट का कर्तव्यशास्त्र: फल की इच्छा के बिना ‘निरपेक्ष आदेश’ (Categorical Imperative) के अनुसार कर्तव्य का पालन करें और प्रत्येक मनुष्य को साध्य मानें, केवल साधन नहीं।',
+        quoteEn: '“Act only according to that maxim whereby you can at the same time will that it should become a universal law.” — Immanuel Kant',
+        quoteHi: '“केवल उसी नियम के अनुसार आचरण करो जिसे तुम एक सार्वभौम नियम बनते देखना चाहो।” — इमैनुएल कांट'
+      },
+      {
+        id: 'utilitarianism-pragmatism',
+        category: 'modern',
+        tagEn: 'Modern • 19th Century',
+        tagHi: 'आधुनिक • १९वीं शताब्दी',
+        eraEn: '1789–1930 CE',
+        eraHi: '१७८९–१९३० ई.',
+        titleEn: 'Utilitarianism & Pragmatism',
+        titleHi: 'उपयोगितावाद एवं व्यवहारवाद',
+        founderEn: 'Jeremy Bentham, J.S. Mill • C.S. Peirce, William James, John Dewey',
+        founderHi: 'जेरेमी बेंथम, जॉन स्टुअर्ट मिल • विलियम जेम्स, जॉन डीवी',
+        summaryEn: 'Consequentialist ethics maximizing well-being alongside American Pragmatism, which judges ideas and truths by their real-world practical consequences.',
+        summaryHi: 'अधिकतम लोगों के अधिकतम सुख पर आधारित नैतिकता और अमेरिकी व्यवहारवाद, जो विचारों व सत्य की परीक्षा उनके व्यावहारिक परिणामों से करता है।',
+        chipsEn: ['Greatest Happiness', 'Higher Pleasures', 'Cash Value of Truth'],
+        chipsHi: ['अधिकतम सुख सिद्धांत', 'उच्चतर सुख', 'व्यावहारिक सत्य'],
+        metaphysicsEn: 'Pragmatism shifts away from fixed eternal essences toward an open, evolving universe shaped by human inquiry, action, and adaptation.',
+        metaphysicsHi: 'व्यवहारवाद स्थिर शाश्वत तत्त्वों के स्थान पर एक विकासशील और गतिशील विश्व की अवधारणा रखता है जिसे मानवीय अनुभव और कर्म आकार देते हैं।',
+        epistemologyEn: 'Peirce, James, and Dewey: a belief’s meaning and truth lie in its verifiable practical effects and problem-solving instrumental value (Fallibilism & Instrumentalism).',
+        epistemologyHi: 'पीर्स, जेम्स और डीवी के अनुसार किसी विचार का अर्थ और सत्य उसके व्यावहारिक परिणामों एवं समस्या-समाधान की क्षमता में निहित है।',
+        ethicsEn: 'Bentham proposed quantitative Hedonic Calculus; J.S. Mill refined Utilitarianism by distinguishing qualitative higher intellectual pleasures from lower bodily pleasures, and defended individual liberty (Harm Principle).',
+        ethicsHi: 'बेंथम ने मात्रात्मक सुख-गणना दी; मिल ने गुणात्मक उच्चतर बौद्धिक सुखों को श्रेष्ठ माना (“संतुष्ट सूअर से असंतुष्ट सुकरात बेहतर है”) और व्यक्ति-स्वतंत्रता का समर्थन किया।',
+        quoteEn: '“It is better to be a human being dissatisfied than a pig satisfied; better to be Socrates dissatisfied than a fool satisfied.” — J.S. Mill',
+        quoteHi: '“एक संतुष्ट मूर्ख की अपेक्षा एक असंतुष्ट सुकरात होना कहीं बेहतर है।” — जॉन स्टुअर्ट मिल'
+      },
+      {
+        id: 'existentialism',
+        category: 'contemporary',
+        tagEn: 'Contemporary • Continental',
+        tagHi: 'समकालीन • महाद्वीपीय दर्शन',
+        eraEn: '19th – 20th Century',
+        eraHi: '१९वीं – २०वीं शताब्दी',
+        titleEn: 'Existentialism & Phenomenology',
+        titleHi: 'अस्तित्ववाद एवं संवृतिशास्त्र',
+        founderEn: 'Kierkegaard, Nietzsche, Husserl, Heidegger, Sartre, Beauvoir',
+        founderHi: 'किर्केगार्द, नीत्शे, हुसर्ल, हाइडेगर, सार्त्र, सिमोन द बोउवार',
+        summaryEn: 'Centers on lived human experience, radical freedom, anxiety, authenticity, and the creation of meaning in a universe without pre-packaged purpose.',
+        summaryHi: 'जीवंत मानवीय अनुभव, अमूल्य स्वतंत्रता, संत्रास, प्रामाणिकता और अर्थहीन प्रतीत होते जगत् में स्वयं अर्थ-निर्माण पर केंद्रित दर्शन।',
+        chipsEn: ['Existence Precedes Essence', 'Dasein', 'Authenticity', 'Übermensch'],
+        chipsHi: ['अस्तित्व सार से पूर्व है', 'प्रामाणिकता', 'स्वतंत्रता एवं उत्तरदायित्व'],
+        metaphysicsEn: 'Husserl’s Phenomenology studies conscious experience directly (“back to the things themselves”); Heidegger analyzes human existence as Dasein (Being-in-the-world); Sartre contrasts Being-in-itself (objects) with Being-for-itself (free consciousness).',
+        metaphysicsHi: 'हुसर्ल का संवृतिशास्त्र शुद्ध चेतना के अनुभव का अध्ययन करता है; हाइडेगर ने मानव अस्तित्व को ‘दाज़ाइन’ (Dasein) कहा; सार्त्र ने जड़ सत्ता और स्वतंत्र चेतना में भेद किया।',
+        epistemologyEn: 'Rejects detached, purely abstract objectivity; truth is grasped through lived engagement, subjectivity (Kierkegaard: “Truth is subjectivity”), and perspectival interpretation (Nietzsche).',
+        epistemologyHi: 'शुद्ध अमूर्त वस्तुनिष्ठता को अस्वीकार कर जीवंत आत्मनिष्ठ अनुभव और परिप्रेक्ष्यवाद को ज्ञान का आधार मानता है।',
+        ethicsEn: 'Sartre: “Existence precedes essence” — humans are condemned to be free and bear full responsibility for their choices, avoiding Bad Faith (self-deception). Nietzsche urges life-affirmation and creating one’s own values.',
+        ethicsHi: 'सार्त्र: “अस्तित्व सार से पूर्व है”—मनुष्य स्वतंत्र होने के लिए विवश है और अपने प्रत्येक चयन के लिए स्वयं उत्तरदायी है। नीत्शे जीवन-स्वीकृति और नए मूल्यों के सृजन का आह्वान करते हैं।',
+        quoteEn: '“Man is nothing else but what he makes of himself.” — Jean-Paul Sartre',
+        quoteHi: '“मनुष्य वही है जो वह स्वयं को बनाता है।” — ज्याँ-पॉल सार्त्र'
+      },
+      {
+        id: 'analytic-postmodern',
+        category: 'contemporary',
+        tagEn: 'Contemporary • 20th Century',
+        tagHi: 'समकालीन • २०वीं शताब्दी',
+        eraEn: '20th Century – Present',
+        eraHi: '२०वीं शताब्दी – वर्तमान',
+        titleEn: 'Analytic Philosophy & Postmodernism',
+        titleHi: 'विश्लेषणात्मक एवं उत्तर-आधुनिक दर्शन',
+        founderEn: 'Bertrand Russell, Ludwig Wittgenstein, Karl Popper • Foucault, Derrida',
+        founderHi: 'बर्ट्रेंड रसेल, विटगेंस्टाइन, कार्ल पॉपर • मिशेल फूको, जैक देरिदा',
+        summaryEn: 'The Linguistic Turn: Analytic thinkers clarify philosophy through logic, language, and scientific falsifiability, while Postmodernists deconstruct grand narratives and power structures.',
+        summaryHi: 'भाषायी मोड़: विश्लेषणात्मक दार्शनिक तर्क, भाषा और वैज्ञानिक मिथ्यापनीयता से समस्याओं को सुलझाते हैं, जबकि उत्तर-आधुनिकतावादी महा-आख्यानों और सत्ता-संरचनाओं का विखंडन करते हैं।',
+        chipsEn: ['Language Games', 'Falsifiability', 'Deconstruction', 'Power/Knowledge'],
+        chipsHi: ['भाषा-क्रीड़ा', 'मिथ्यापनीयता', 'विखंडनवाद', 'सत्ता एवं ज्ञान'],
+        metaphysicsEn: 'Early Analytic Logical Atomism (Russell, early Wittgenstein) mapped language onto atomic facts; later Wittgenstein dissolved metaphysical puzzles as linguistic confusions. Postmodernism questions fixed essences and universal foundations.',
+        metaphysicsHi: 'प्रारंभिक विश्लेषणात्मक दर्शन ने तार्किक परमाणुवाद दिया; परवर्ती विटगेंस्टाइन ने तत्त्वमीमांसीय उलझनों को भाषा के दुरुपयोग से उत्पन्न भ्रम बताया। उत्तर-आधुनिकतावाद स्थिर सार को चुनौती देता है।',
+        epistemologyEn: 'Later Wittgenstein: meaning is use within “Language Games.” Karl Popper replaced verification with Falsifiability as the criterion of science. Michel Foucault showed how knowledge systems are intertwined with social power; Derrida introduced Deconstruction.',
+        epistemologyHi: 'विटगेंस्टाइन: शब्दों का अर्थ उनके प्रयोग (‘भाषा-क्रीड़ा’) में है। कार्ल पॉपर ने विज्ञान की कसौटी ‘मिथ्यापनीयता’ (Falsifiability) बताई। फूको ने ज्ञान-सत्ता संबंध और देरिदा ने विखंडनवाद प्रस्तुत किया।',
+        ethicsEn: 'Contemporary ethics expands into applied bioethics, distributive justice (John Rawls’ Veil of Ignorance), environmental philosophy, and critical theory.',
+        ethicsHi: 'समकालीन नीतिशास्त्र में जॉन रॉल्स का न्याय सिद्धांत (अज्ञान का पर्दा), जैव-नीतिशास्त्र, पर्यावरण दर्शन और सामाजिक न्याय प्रमुख हैं।',
+        quoteEn: '“Whereof one cannot speak, thereof one must be silent.” — Ludwig Wittgenstein, Tractatus 7',
+        quoteHi: '“जिसके विषय में कहा नहीं जा सकता, उसके विषय में मौन रहना चाहिए।” — लुडविग विटगेंस्टाइन'
+      }
+    ];
+
+    const COMPARISONS = [
+      {
+        dimEn: 'Etymology & Core Meaning', dimHi: 'व्युत्पत्ति एवं मूल अर्थ',
+        inEn: 'Darshana (दृश् धातु — “to see”): direct experiential vision of ultimate reality.',
+        inHi: 'दर्शन (‘दृश्’ धातु — देखना): परम सत्य का प्रत्यक्ष एवं अनुभवात्मक साक्षात्कार।',
+        weEn: 'Philosophia (Philo + Sophia — “love of wisdom”): rational, conceptual pursuit of truth.',
+        weHi: 'फिलोसॉफिया (ज्ञान के प्रति प्रेम): तर्क और बौद्धिक अन्वेषण द्वारा सत्य की खोज।'
+      },
+      {
+        dimEn: 'Primary Motivation', dimHi: 'प्रमुख प्रेरणा',
+        inEn: 'Practical liberation from existential suffering (Dukkha) and attainment of Moksha / Nirvana / Kaivalya.',
+        inHi: 'आध्यात्मिक दुःख की आत्यंतिक निवृत्ति और मोक्ष / निर्वाण / कैवल्य की प्राप्ति।',
+        weEn: 'Intellectual wonder (Plato/Aristotle), systematic doubt (Descartes), and conceptual clarity.',
+        weHi: 'बौद्धिक विस्मय (प्लेटो/अरस्तू), तार्किक संशय (देकार्त) और वैचारिक स्पष्टता।'
+      },
+      {
+        dimEn: 'Epistemology & Method', dimHi: 'ज्ञानमीमांसा एवं पद्धति',
+        inEn: 'Pramana-shastra (up to 6 Pramanas including Shruti & Yogic intuition), synthesis of reason and inner discipline.',
+        inHi: 'प्रमाणशास्त्र (६ प्रमाण तक, जिनमें शब्द और योगज प्रत्यक्ष शामिल हैं), तर्क और साधना का समन्वय।',
+        weEn: 'Logic, Rationalism, Empiricism, Scientific Method, Phenomenology, and Linguistic Analysis.',
+        weHi: 'तर्कशास्त्र, बुद्धिवाद, अनुभववाद, वैज्ञानिक पद्धति, संवृतिशास्त्र और भाषा-विश्लेषण।'
+      },
+      {
+        dimEn: 'View of Time & Cosmos', dimHi: 'काल एवं सृष्टि की अवधारणा',
+        inEn: 'Predominantly cyclical (Yugas, Kalpas, Samsara — recurring creation and dissolution).',
+        inHi: 'मुख्यतः चक्रीय काल (युग, कल्प, सृष्टि एवं प्रलय का अनवरत चक्र)।',
+        weEn: 'Predominantly linear (historical progression from creation/origin toward a future goal).',
+        weHi: 'मुख्यतः रेखीय काल (आरंभ से भविष्य की ओर ऐतिहासिक प्रगति)।'
+      },
+      {
+        dimEn: 'Philosophy & Spirituality', dimHi: 'दर्शन एवं आध्यात्मिकता',
+        inEn: 'Deeply integrated; philosophy is a lived way of life (Sadhana) alongside rigorous logic (except Charvaka).',
+        inHi: 'गहन रूप से एकात्म; दर्शन केवल सिद्धांत नहीं बल्कि साधना और जीवन-पद्धति है (चार्वाक को छोड़कर)।',
+        weEn: 'Historically intertwined in the Medieval era, but sharply separated from religion in Modernity.',
+        weHi: 'मध्यकाल में धर्म से जुड़ा था, किंतु आधुनिक काल में धर्मशास्त्र से पूर्णतः स्वतंत्र हो गया।'
+      }
+    ];
+
+    const DIALOGUES = [
+      {
+        inEn: 'Advaita Vedanta (Shankara)', inHi: 'अद्वैत वेदांत (शंकर)',
+        weEn: 'Parmenides, Spinoza & Kant', weHi: 'पारमेनाइड्स, स्पिनोज़ा एवं कांट',
+        bodyEn: 'Like Parmenides and Spinoza, Advaita affirms a single non-dual Reality (Brahman). Its distinction between Vyavaharika (empirical) and Paramarthika (absolute) parallels Kant’s Phenomena vs. Noumena—though Advaita insists the Absolute is directly realizable as Atman.',
+        bodyHi: 'पारमेनाइड्स और स्पिनोज़ा की भाँति अद्वैत एक अद्वितीय परम सत्ता (ब्रह्म) को मानता है। शंकर का व्यावहारिक-पारमार्थिक भेद कांट के संवृति-परमार्थ (Phenomena-Noumena) के समानांतर है, पर अद्वैत में आत्म-साक्षात्कार संभव है।'
+      },
+      {
+        inEn: 'Sankhya Dualism', inHi: 'सांख्य द्वैतवाद',
+        weEn: 'Cartesian Dualism (Descartes)', weHi: 'देकार्त का द्वैतवाद',
+        bodyEn: 'Both distinguish consciousness from matter, yet with a crucial difference: Descartes treats the thinking mind (Res Cogitans) as consciousness itself, whereas Sankhya places the mind (Buddhi, Ahamkara, Manas) inside subtle Prakriti, keeping Purusha as pure witness awareness.',
+        bodyHi: 'दोनों चेतना और जड़ में भेद करते हैं, किंतु अंतर महत्वपूर्ण है: देकार्त विचारशील मन को ही चेतना मानते हैं, जबकि सांख्य मन-बुद्धि को सूक्ष्म प्रकृति का भाग और पुरुष को शुद्ध साक्षी चेतना मानता है।'
+      },
+      {
+        inEn: 'Buddhism (Anatta & Flux)', inHi: 'बौद्ध अनात्मवाद एवं क्षणिकवाद',
+        weEn: 'Heraclitus & David Hume', weHi: 'हेराक्लाइटस एवं डेविड ह्यूम',
+        bodyEn: 'Buddhist Kshanikavada echoes Heraclitus’ universal flux, while Anatmavada (no enduring soul behind the five aggregates) remarkably anticipates David Hume’s Bundle Theory of the Self—arrived at 2,200 years earlier through meditative analysis.',
+        bodyHi: 'बौद्ध क्षणिकवाद हेराक्लाइटस के निरंतर प्रवाह जैसा है, और अनात्मवाद (स्थायी आत्मा का निषेध) डेविड ह्यूम के ‘संवेदना-पुंज सिद्धांत’ से २२०० वर्ष पूर्व ही वैसा ही निष्कर्ष प्रस्तुत करता है।'
+      },
+      {
+        inEn: 'Bhagavad Gita (Nishkama Karma)', inHi: 'भगवद्गीता (निष्काम कर्म)',
+        weEn: 'Kant’s Categorical Imperative', weHi: 'कांट का निरपेक्ष आदेश',
+        bodyEn: 'Both champion “duty for duty’s sake” free from selfish attachment to outcomes. While Kant grounds duty in autonomous rational law, the Gita situates Nishkama Karma within cosmic harmony (Lokasangraha) and inner equanimity (Samatvam).',
+        bodyHi: 'दोनों स्वार्थरहित ‘कर्तव्य के लिए कर्तव्य’ पर बल देते हैं। कांट कर्तव्य को शुद्ध तार्किक नियम से जोड़ते हैं, जबकि गीता निष्काम कर्म को लोकसंग्रह और समत्व योग से जोड़ती है।'
+      },
+      {
+        inEn: 'Nyaya 5-Step Syllogism', inHi: 'न्याय का पंचावयव अनुमान',
+        weEn: 'Aristotle’s 3-Step Syllogism', weHi: 'अरस्तू का त्रि-अवयव न्यायवाक्य',
+        bodyEn: 'Aristotle’s syllogism is purely formal and deductive (Major Premise → Minor Premise → Conclusion), whereas Nyaya’s Panchavayava combines deduction and empirical induction by requiring a concrete real-world example (Udaharana) verifying Vyapti.',
+        bodyHi: 'अरस्तू का न्यायवाक्य शुद्ध आकारिक और निगमनात्मक है, जबकि न्याय का पंचावयव अनुमान (प्रतिज्ञा, हेतु, उदाहरण, उपनय, निगमन) ठोस उदाहरण के माध्यम से निगमन और आगमन दोनों का समन्वय करता है।'
+      },
+      {
+        inEn: 'Jain Anekantavada', inHi: 'जैन अनेकांतवाद',
+        weEn: 'Perspectivism & Pragmatism', weHi: 'परिप्रेक्ष्यवाद एवं व्यवहारवाद',
+        bodyEn: 'Jainism’s doctrine of many-sided truth (Syadvada) resonates with Nietzschean perspectivism and modern pluralism, offering a rigorous logical framework for intellectual non-violence and inter-philosophical dialogue.',
+        bodyHi: 'जैन दर्शन का अनेकांतवाद और स्याद्वाद आधुनिक बहुलवाद एवं परिप्रेक्ष्यवाद से मेल खाता है, जो बौद्धिक अहिंसा और संवाद के लिए एक सशक्त तार्किक आधार प्रदान करता है।'
+      }
+    ];
+
+    const TIMELINE = [
+      {
+        periodEn: '1500 – 600 BCE', periodHi: '१५०० – ६०० ई.पू.',
+        inEn: 'Vedas & Principal Upanishads (Brahman, Atman, Rta, Karma).',
+        inHi: 'वेद एवं प्रमुख उपनिषद् (ब्रह्म, आत्मा, ऋत और कर्म सिद्धांत)।',
+        weEn: 'Homeric & Hesiodic mythic age preceding systematic Greek philosophy.',
+        weHi: 'होमर एवं हेसियोड का पौराणिक युग (व्यवस्थित दर्शन से पूर्व)।'
+      },
+      {
+        periodEn: '600 – 300 BCE', periodHi: '६०० – ३०० ई.पू.',
+        inEn: 'Rise of Shramana traditions (Buddha, Mahavira), Charvaka, early Sankhya & Sutras.',
+        inHi: 'श्रमण परंपरा का उदय (बुद्ध, महावीर), चार्वाक, प्रारंभिक सांख्य एवं सूत्र साहित्य।',
+        weEn: 'Pre-Socratics (Thales, Heraclitus, Parmenides), Socrates, Plato, and Aristotle.',
+        weHi: 'सुकरात-पूर्व दार्शनिक, सुकरात, प्लेटो और अरस्तू का स्वर्ण युग।'
+      },
+      {
+        periodEn: '200 BCE – 500 CE', periodHi: '२०० ई.पू. – ५०० ई.',
+        inEn: 'Systematization of Shad-Darshanas: Patanjali’s Yoga Sutras, Nyaya, Vaisheshika, Nagarjuna’s Madhyamaka.',
+        inHi: 'षड्दर्शनों का व्यवस्थितीकरण: पतंजलि के योगसूत्र, न्याय, वैशेषिक, नागार्जुन का माध्यमिक।',
+        weEn: 'Hellenistic Stoicism & Epicureanism, Plotinus (Neoplatonism), St. Augustine.',
+        weHi: 'स्टोइकवाद, एपिक्यूरियनवाद, प्लोटिनस (नव-प्लेटोवाद) और सेंट ऑगस्टाइन।'
+      },
+      {
+        periodEn: '700 – 1400 CE', periodHi: '७०० – १४०० ई.',
+        inEn: 'Great Vedanta Acharyas: Adi Shankara (Advaita), Ramanuja (Vishishtadvaita), Madhva (Dvaita), Navya-Nyaya.',
+        inHi: 'महान वेदांत आचार्य: आदि शंकराचार्य, रामानुजाचार्य, मध्वाचार्य एवं नव्य-न्याय।',
+        weEn: 'Islamic Golden Age (Avicenna, Averroes) & European Scholasticism (Thomas Aquinas).',
+        weHi: 'इस्लामी स्वर्ण युग (इब्न सीना, इब्न रुश्द) एवं यूरोपीय पांडित्यवाद (थॉमस एक्विनास)।'
+      },
+      {
+        periodEn: '1600 – 1900 CE', periodHi: '१६०० – १९०० ई.',
+        inEn: 'Neo-Vedanta & Indian Renaissance: Swami Vivekananda, Sri Aurobindo, Rabindranath Tagore.',
+        inHi: 'नव-वेदांत एवं भारतीय पुनर्जागरण: स्वामी विवेकानंद, श्री अरविंद, रवींद्रनाथ टैगोर।',
+        weEn: 'Descartes, Spinoza, Locke, Hume, Kant, Hegel, Mill, Nietzsche, Pragmatism.',
+        weHi: 'देकार्त, स्पिनोज़ा, लॉक, ह्यूम, कांट, हेगेल, मिल, नीत्शे और व्यवहारवाद।'
+      },
+      {
+        periodEn: '20th – 21st Century', periodHi: '२०वीं – २१वीं शताब्दी',
+        inEn: 'S. Radhakrishnan, J. Krishnamurti, K.C. Bhattacharyya, Global Yoga & Consciousness Studies.',
+        inHi: 'डॉ. एस. राधाकृष्णन, जे. कृष्णमूर्ति, के.सी. भट्टाचार्य एवं वैश्विक योग-चेतना अध्ययन।',
+        weEn: 'Wittgenstein, Heidegger, Sartre, Popper, Rawls, Foucault, Derrida & Philosophy of Mind/AI.',
+        weHi: 'विटगेंस्टाइन, हाइडेगर, सार्त्र, पॉपर, रॉल्स, फूको, देरिदा एवं मन-एआई दर्शन।'
+      }
+    ];
+
+    const QUIZ = [
+      {
+        qEn: 'Which Indian philosophical school accepts only Pratyaksha (direct perception) as a valid Pramana?',
+        qHi: 'कौन सा भारतीय दर्शन केवल ‘प्रत्यक्ष’ को ही एकमात्र प्रमाण स्वीकार करता है?',
+        optsEn: ['Vaisheshika', 'Charvaka (Lokayata)', 'Buddhism', 'Purva Mimamsa'],
+        optsHi: ['वैशेषिक', 'चार्वाक (लोकायत)', 'बौद्ध दर्शन', 'पूर्व मीमांसा'],
+        ans: 1,
+        expEn: 'Charvaka is a radical empiricist and materialist school that accepts only Pratyaksha and rejects Anumana (inference) and Shabda (testimony).',
+        expHi: 'चार्वाक कट्टर अनुभववादी और भौतिकवादी दर्शन है जो केवल प्रत्यक्ष को प्रमाण मानता है तथा अनुमान और शब्द का खंडन करता है।'
+      },
+      {
+        qEn: 'In Sankhya philosophy, how many Tattvas (fundamental principles) are recognized?',
+        qHi: 'सांख्य दर्शन में कुल कितने तत्त्व स्वीकार किए गए हैं?',
+        optsEn: ['7 Tattvas', '16 Tattvas', '25 Tattvas', '36 Tattvas'],
+        optsHi: ['७ तत्त्व', '१६ तत्त्व', '२५ तत्त्व', '३६ तत्त्व'],
+        ans: 2,
+        expEn: 'Classical Sankhya recognizes 25 Tattvas: Purusha, Prakriti, and 23 evolutes of Prakriti. Patanjali’s Yoga adds Ishvara as the 26th.',
+        expHi: 'सांख्य दर्शन में २५ तत्त्व (पुरुष, प्रकृति और प्रकृति के २३ विकार) माने जाते हैं। योग दर्शन इसमें २६वें तत्त्व ईश्वर को जोड़ता है।'
+      },
+      {
+        qEn: 'Which Western philosopher formulated the famous statement “Cogito, ergo sum” (I think, therefore I am)?',
+        qHi: '“कोगिटो एर्गो सम” (मैं सोचता हूँ, अतः मैं हूँ) का प्रसिद्ध सिद्धांत किस पाश्चात्य दार्शनिक ने दिया?',
+        optsEn: ['John Locke', 'René Descartes', 'Immanuel Kant', 'Baruch Spinoza'],
+        optsHi: ['जॉन लॉक', 'रेने देकार्त', 'इमैनुएल कांट', 'बारूख स्पिनोज़ा'],
+        ans: 1,
+        expEn: 'René Descartes arrived at “Cogito, ergo sum” through his method of systematic doubt as the indubitable foundation of Rationalism.',
+        expHi: 'रेने देकार्त ने अपनी संशय-पद्धति के माध्यम से बुद्धिवाद के असंदिग्ध आधार के रूप में “मैं सोचता हूँ, अतः मैं हूँ” स्थापित किया।'
+      },
+      {
+        qEn: 'Anekantavada (many-sided reality) and Syadvada (sevenfold predication) belong to which tradition?',
+        qHi: 'अनेकांतवाद और स्याद्वाद (सप्तभंगी नय) किस दर्शन परंपरा के सिद्धांत हैं?',
+        optsEn: ['Jainism', 'Nyaya', 'Advaita Vedanta', 'Buddhism'],
+        optsHi: ['जैन दर्शन', 'न्याय दर्शन', 'अद्वैत वेदांत', 'बौद्ध दर्शन'],
+        ans: 0,
+        expEn: 'Jainism teaches Anekantavada (reality has infinite aspects) and Syadvada (conditional truth statements from partial viewpoints).',
+        expHi: 'जैन दर्शन सत्य के बहुआयामी स्वरूप को अनेकांतवाद और सापेक्ष कथनों की प्रणाली को स्याद्वाद कहता है।'
+      },
+      {
+        qEn: 'Aristotle’s ethical principle that virtue lies between excess and deficiency is known as:',
+        qHi: 'अरस्तू का यह नैतिक सिद्धांत कि सद्गुण अति और न्यूनता के बीच स्थित है, क्या कहलाता है?',
+        optsEn: ['Categorical Imperative', 'Golden Mean', 'Utilitarian Calculus', 'Social Contract'],
+        optsHi: ['निरपेक्ष आदेश', 'स्वर्णिम मध्यम मार्ग (Golden Mean)', 'सुख-गणना', 'सामाजिक समझौता'],
+        ans: 1,
+        expEn: 'In the Nicomachean Ethics, Aristotle defines moral virtue as the Golden Mean (e.g., courage between cowardice and recklessness).',
+        expHi: 'निकोमैशियन एथिक्स में अरस्तू ने सद्गुण को दो अतियों के बीच का ‘स्वर्णिम मध्यम मार्ग’ (जैसे कायरता और दुस्साहस के बीच साहस) बताया है।'
+      },
+      {
+        qEn: 'Who founded Vishishtadvaita (Qualified Non-Dualism) Vedanta?',
+        qHi: 'विशिष्टाद्वैत वेदांत के प्रवर्तक कौन थे?',
+        optsEn: ['Adi Shankaracharya', 'Sri Madhvacharya', 'Sri Ramanujacharya', 'Maharshi Jaimini'],
+        optsHi: ['आदि शंकराचार्य', 'श्री मध्वाचार्य', 'श्री रामानुजाचार्य', 'महर्षि जैमिनी'],
+        ans: 2,
+        expEn: 'Sri Ramanujacharya authored Sri Bhashya and taught Vishishtadvaita, where Chit (souls) and Achit (matter) form the real body of Saguna Brahman.',
+        expHi: 'श्री रामानुजाचार्य ने श्रीभाष्य की रचना कर विशिष्टाद्वैत की स्थापना की, जिसमें चित् और अचित् सगुण ब्रह्म के वास्तविक शरीर हैं।'
+      },
+      {
+        qEn: 'Which British Empiricist argued that the self is merely a “bundle of perceptions” and critiqued causality?',
+        qHi: 'किस ब्रिटिश अनुभववादी दार्शनिक ने आत्मा को केवल ‘संवेदनाओं का पुंज’ कहा और कारणता की आलोचना की?',
+        optsEn: ['David Hume', 'George Berkeley', 'John Locke', 'Thomas Hobbes'],
+        optsHi: ['डेविड ह्यूम', 'जॉर्ज बर्कले', 'जॉन लॉक', 'थॉमस हॉब्स'],
+        ans: 0,
+        expEn: 'David Hume’s Bundle Theory of the Self and critique of necessary causal connection famously “awoke Immanuel Kant from his dogmatic slumber.”',
+        expHi: 'डेविड ह्यूम के आत्मा-संबंधी पुंज सिद्धांत और कारणता के विश्लेषण ने इमैनुएल कांट को उनकी ‘रूढ़िवादी निद्रा’ से जगाया।'
+      },
+      {
+        qEn: 'In Buddhist philosophy, Pratityasamutpada refers to:',
+        qHi: 'बौद्ध दर्शन में ‘प्रतीत्यसमुत्पाद’ का क्या अर्थ है?',
+        optsEn: ['Eternal Soul', 'Dependent Origination', 'Atomic Pluralism', 'Vedic Infallibility'],
+        optsHi: ['नित्य आत्मा', 'कार्य-कारण पर आश्रित उत्पत्ति (Dependent Origination)', 'परमाणुवाद', 'वेदों की अपौरुषेयता'],
+        ans: 1,
+        expEn: 'Pratityasamutpada (Dependent Origination) is the core Buddhist law that every phenomenon arises in dependence upon causes and conditions.',
+        expHi: 'प्रतीत्यसमुत्पाद बौद्ध दर्शन का केंद्रीय सिद्धांत है कि प्रत्येक वस्तु कारणों और परिस्थितियों पर आश्रित होकर उत्पन्न होती है।'
+      },
+      {
+        qEn: 'Immanuel Kant’s deontological ethics is anchored in which principle?',
+        qHi: 'इमैनुएल कांट का कर्तव्यवादी नीतिशास्त्र किस सिद्धांत पर आधारित है?',
+        optsEn: ['Greatest Happiness Principle', 'Categorical Imperative', 'Will to Power', 'Harm Principle'],
+        optsHi: ['अधिकतम सुख सिद्धांत', 'निरपेक्ष आदेश (Categorical Imperative)', 'शक्ति की इच्छा', 'हानि सिद्धांत'],
+        ans: 1,
+        expEn: 'Kant’s Categorical Imperative commands universalizable moral duty and treating rational beings as ends in themselves.',
+        expHi: 'कांट का निरपेक्ष आदेश सार्वभौम कर्तव्य-पालन और मनुष्य को सदैव साध्य मानने का निर्देश देता है।'
+      },
+      {
+        qEn: 'How many steps (Avayavas) are in a classical Nyaya syllogism for convincing others (Pararthanumana)?',
+        qHi: 'न्याय दर्शन के परार्थानुमान में कितने अवयव (चरण) होते हैं?',
+        optsEn: ['3 steps', '4 steps', '5 steps', '7 steps'],
+        optsHi: ['३ अवयव', '४ अवयव', '५ अवयव', '७ अवयव'],
+        ans: 2,
+        expEn: 'Nyaya uses a 5-step syllogism (Panchavayava): Pratijna, Hetu, Udaharana, Upanaya, and Nigamana.',
+        expHi: 'न्याय दर्शन में पंचावयव अनुमान होता है: प्रतिज्ञा, हेतु, उदाहरण, उपनय और निगमन।'
+      },
+      {
+        qEn: 'Which existentialist thinker famously declared that “Existence precedes essence”?',
+        qHi: 'किस अस्तित्ववादी दार्शनिक ने प्रसिद्ध कथन “अस्तित्व सार से पूर्व है” (Existence precedes essence) दिया?',
+        optsEn: ['Jean-Paul Sartre', 'Ludwig Wittgenstein', 'Karl Popper', 'G.W.F. Hegel'],
+        optsHi: ['ज्याँ-पॉल सार्त्र', 'लुडविग विटगेंस्टाइन', 'कार्ल पॉपर', 'जी.डब्ल्यू.एफ. हेगेल'],
+        ans: 0,
+        expEn: 'Jean-Paul Sartre argued that humans first exist and then define their own essence through free, responsible choices.',
+        expHi: 'ज्याँ-पॉल सार्त्र के अनुसार मनुष्य पहले अस्तित्व में आता है और फिर अपने स्वतंत्र निर्णयों से अपना सार स्वयं निर्मित करता है।'
+      },
+      {
+        qEn: 'Karl Popper proposed which criterion to demarcate genuine science from pseudoscience?',
+        qHi: 'कार्ल पॉपर ने वास्तविक विज्ञान और छद्म-विज्ञान के बीच भेद करने के लिए कौन सी कसौटी दी?',
+        optsEn: ['Verificationism', 'Falsifiability', 'Intuitionism', 'Deconstruction'],
+        optsHi: ['सत्यापनीयता', 'मिथ्यापनीयता (Falsifiability)', 'अंतर्ज्ञानवाद', 'विखंडनवाद'],
+        ans: 1,
+        expEn: 'Karl Popper argued that a theory is scientific only if it makes risky predictions that can, in principle, be empirically falsified.',
+        expHi: 'कार्ल पॉपर के अनुसार कोई सिद्धांत तभी वैज्ञानिक है जब उसे अनुभव द्वारा असत्य सिद्ध (मिथ्यापित) किए जाने की संभावना हो।'
+      }
+    ];
+
+    let state = {
+      lang: 'en',
+      theme: 'light',
+      indianFilter: 'all',
+      indianQuery: '',
+      westernFilter: 'all',
+      westernQuery: '',
+      quizIdx: 0,
+      quizScore: 0,
+      quizAnswered: false,
+      quizSelected: null
+    };
+
+    try {
+      const savedLang = localStorage.getItem('ds_lang');
+      const savedTheme = localStorage.getItem('ds_theme');
+      if (savedLang) state.lang = savedLang;
+      if (savedTheme) state.theme = savedTheme;
+    } catch (e) {}
+
+    function applyPreferences() {
+      document.documentElement.setAttribute('data-lang', state.lang);
+      document.documentElement.setAttribute('data-theme', state.theme);
+      document.querySelectorAll('[data-set-lang]').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.setLang === state.lang);
+      });
+      document.getElementById('themeToggle').textContent = state.theme === 'dark' ? '☀️' : '🌙';
+    }
+
+    function bi(en, hi, inline = false) {
+      const tag = inline ? 'span' : 'div';
+      return `<${tag} class="en">${en}</${tag}><${tag} class="hi">${hi}</${tag}>`;
+    }
+
+    function renderCards(items, gridId, type, filterVal, queryVal) {
+      const grid = document.getElementById(gridId);
+      const q = queryVal.trim().toLowerCase();
+      const filtered = items.filter(item => {
+        const matchCat = filterVal === 'all' || item.category === filterVal;
+        if (!matchCat) return false;
+        if (!q) return true;
+        const hay = [
+          item.titleEn, item.titleHi, item.founderEn, item.founderHi,
+          item.summaryEn, item.summaryHi, ...item.chipsEn, ...item.chipsHi
+        ].join(' ').toLowerCase();
+        return hay.includes(q);
+      });
+
+      if (!filtered.length) {
+        grid.innerHTML = `<div class="empty-state">${bi('No matching philosophical schools found. Try another keyword or filter.', 'कोई मिलान वाला दर्शन नहीं मिला। कृपया अन्य शब्द या फ़िल्टर आज़माएँ।')}</div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(item => {
+        let tagCls = 'tag-western';
+        if (type === 'indian') {
+          tagCls = item.category === 'astika' ? 'tag-astika' : (item.category === 'vedanta' ? 'tag-vedanta' : 'tag-nastika');
+        }
+        const chipsHtml = item.chipsEn.map((c, i) => `<span class="chip"><span class="en">${c}</span><span class="hi">${item.chipsHi[i] || c}</span></span>`).join('');
+        return `
+          <article class="card ${type}" data-open-id="${item.id}" data-open-type="${type}" tabindex="0" role="button">
+            <div class="card-top">
+              <span class="tag ${tagCls}"><span class="en">${item.tagEn}</span><span class="hi">${item.tagHi}</span></span>
+              <span class="card-era"><span class="en">${item.eraEn}</span><span class="hi">${item.eraHi}</span></span>
+            </div>
+            <h3>${bi(item.titleEn, item.titleHi)}</h3>
+            <div class="card-founder">${bi(item.founderEn, item.founderHi)}</div>
+            <div class="card-summary">${bi(item.summaryEn, item.summaryHi)}</div>
+            <div class="card-meta">${chipsHtml}</div>
+            <div class="card-cta">
+              <span class="en">Read full analysis →</span>
+              <span class="hi">विस्तृत अध्ययन पढ़ें →</span>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function openDetail(id, type) {
+      const list = type === 'indian' ? INDIAN_SCHOOLS : WESTERN_SCHOOLS;
+      const item = list.find(x => x.id === id);
+      if (!item) return;
+      const secCls = type === 'western' ? 'modal-sec western-sec' : 'modal-sec';
+      let tagCls = type === 'western' ? 'tag-western' : (item.category === 'astika' ? 'tag-astika' : (item.category === 'vedanta' ? 'tag-vedanta' : 'tag-nastika'));
+
+      document.getElementById('modalContent').innerHTML = `
+        <span class="tag ${tagCls}"><span class="en">${item.tagEn}</span><span class="hi">${item.tagHi}</span></span>
+        <span class="card-era" style="margin-left:0.5rem;"><span class="en">${item.eraEn}</span><span class="hi">${item.eraHi}</span></span>
+        <h3 id="modalTitle">${bi(item.titleEn, item.titleHi)}</h3>
+        <div class="card-founder" style="margin-bottom:0.75rem;">${bi(item.founderEn, item.founderHi)}</div>
+        <div class="modal-grid">
+          <div class="${secCls}">
+            <h4><span class="en">Metaphysics &amp; Ontology</span><span class="hi">तत्त्वमीमांसा एवं सत्ताशास्त्र</span></h4>
+            ${bi(item.metaphysicsEn, item.metaphysicsHi)}
+          </div>
+          <div class="${secCls}">
+            <h4><span class="en">Epistemology &amp; Logic (Pramanas)</span><span class="hi">ज्ञानमीमांसा एवं तर्कशास्त्र</span></h4>
+            ${bi(item.epistemologyEn, item.epistemologyHi)}
+          </div>
+          <div class="${secCls}">
+            <h4><span class="en">Ethics, Practice &amp; Ultimate Aim</span><span class="hi">नीतिशास्त्र, साधना एवं परम लक्ष्य</span></h4>
+            ${bi(item.ethicsEn, item.ethicsHi)}
+          </div>
+        </div>
+        <div class="quote-box">${bi(item.quoteEn, item.quoteHi)}</div>
+      `;
+      document.getElementById('detailModal').classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeDetail() {
+      document.getElementById('detailModal').classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    function renderComparison() {
+      document.getElementById('comparisonBody').innerHTML = COMPARISONS.map(row => `
+        <tr>
+          <td><strong>${bi(row.dimEn, row.dimHi)}</strong></td>
+          <td>${bi(row.inEn, row.inHi)}</td>
+          <td>${bi(row.weEn, row.weHi)}</td>
+        </tr>
+      `).join('');
+    }
+
+    function renderDialogues() {
+      document.getElementById('bridgeGrid').innerHTML = DIALOGUES.map(d => `
+        <article class="bridge-card">
+          <div class="bridge-pair">
+            <span class="bridge-side bridge-in"><span class="en">${d.inEn}</span><span class="hi">${d.inHi}</span></span>
+            <span class="bridge-arrow">⇄</span>
+            <span class="bridge-side bridge-we"><span class="en">${d.weEn}</span><span class="hi">${d.weHi}</span></span>
+          </div>
+          <div style="font-size:0.9rem;">${bi(d.bodyEn, d.bodyHi)}</div>
+        </article>
+      `).join('');
+    }
+
+    function renderTimeline() {
+      document.getElementById('timelineGrid').innerHTML = TIMELINE.map(t => `
+        <div class="tl-row">
+          <div class="tl-period">${bi(t.periodEn, t.periodHi)}</div>
+          <div class="tl-col">
+            <div class="tl-label kicker-indian"><span class="en">Indian Philosophy</span><span class="hi">भारतीय दर्शन</span></div>
+            ${bi(t.inEn, t.inHi)}
+          </div>
+          <div class="tl-col">
+            <div class="tl-label kicker-western"><span class="en">Western Philosophy</span><span class="hi">पाश्चात्य दर्शन</span></div>
+            ${bi(t.weEn, t.weHi)}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderQuiz() {
+      const box = document.getElementById('quizBox');
+      if (state.quizIdx >= QUIZ.length) {
+        const pct = Math.round((state.quizScore / QUIZ.length) * 100);
+        box.innerHTML = `
+          <div class="quiz-q">${bi(`Quiz Completed — Score: ${state.quizScore} / ${QUIZ.length} (${pct}%)`, `प्रश्नोत्तरी पूर्ण — प्राप्तांक: ${state.quizScore} / ${QUIZ.length} (${pct}%)`)}</div>
+          <p style="color:var(--text-muted); margin-bottom:1.25rem;">
+            ${bi('Review any philosophical school above or retake the quiz to sharpen your mastery.', 'अपनी तैयारी को और सुदृढ़ करने के लिए ऊपर किसी भी दर्शन को पुनः पढ़ें या प्रश्नोत्तरी फिर से दें।')}
+          </p>
+          <button type="button" class="btn btn-indian" id="restartQuiz">
+            <span class="en">Retake Quiz</span><span class="hi">पुनः प्रयास करें</span>
+          </button>
+        `;
+        document.getElementById('restartQuiz').addEventListener('click', () => {
+          state.quizIdx = 0;
+          state.quizScore = 0;
+          state.quizAnswered = false;
+          state.quizSelected = null;
+          renderQuiz();
+        });
+        return;
+      }
+
+      const item = QUIZ[state.quizIdx];
+      box.innerHTML = `
+        <div class="quiz-progress">
+          <span><span class="en">Question ${state.quizIdx + 1} of ${QUIZ.length}</span><span class="hi">प्रश्न ${state.quizIdx + 1} / ${QUIZ.length}</span></span>
+          <span><span class="en">Score: ${state.quizScore}</span><span class="hi">स्कोर: ${state.quizScore}</span></span>
+        </div>
+        <div class="quiz-q">${bi(item.qEn, item.qHi)}</div>
+        <div class="quiz-opts">
+          ${item.optsEn.map((opt, idx) => {
+            let cls = 'quiz-opt';
+            if (state.quizAnswered) {
+              if (idx === item.ans) cls += ' correct';
+              else if (idx === state.quizSelected) cls += ' wrong';
+            }
+            return `<button type="button" class="${cls}" data-opt="${idx}" ${state.quizAnswered ? 'disabled' : ''}>${bi(opt, item.optsHi[idx], true)}</button>`;
+          }).join('')}
+        </div>
+        <div class="quiz-explain ${state.quizAnswered ? 'show' : ''}">
+          ${bi(item.expEn, item.expHi)}
+        </div>
+        ${state.quizAnswered ? `
+          <button type="button" class="btn btn-western" id="nextQuizBtn">
+            <span class="en">${state.quizIdx + 1 < QUIZ.length ? 'Next Question →' : 'View Results →'}</span>
+            <span class="hi">${state.quizIdx + 1 < QUIZ.length ? 'अगला प्रश्न →' : 'परिणाम देखें →'}</span>
+          </button>
+        ` : ''}
+      `;
+
+      box.querySelectorAll('[data-opt]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          if (state.quizAnswered) return;
+          const idx = Number(btn.dataset.opt);
+          state.quizAnswered = true;
+          state.quizSelected = idx;
+          if (idx === item.ans) state.quizScore++;
+          renderQuiz();
+        });
+      });
+
+      const nextBtn = document.getElementById('nextQuizBtn');
+      if (nextBtn) {
+        nextBtn.addEventListener('click', () => {
+          state.quizIdx++;
+          state.quizAnswered = false;
+          state.quizSelected = null;
+          renderQuiz();
+        });
+      }
+    }
+
+    document.querySelectorAll('[data-set-lang]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.lang = btn.dataset.setLang;
+        try { localStorage.setItem('ds_lang', state.lang); } catch (e) {}
+        applyPreferences();
+      });
+    });
+
+    document.getElementById('themeToggle').addEventListener('click', () => {
+      state.theme = state.theme === 'dark' ? 'light' : 'dark';
+      try { localStorage.setItem('ds_theme', state.theme); } catch (e) {}
+      applyPreferences();
+    });
+
+    document.getElementById('indianSearch').addEventListener('input', e => {
+      state.indianQuery = e.target.value;
+      renderCards(INDIAN_SCHOOLS, 'indianGrid', 'indian', state.indianFilter, state.indianQuery);
+    });
+
+    document.getElementById('westernSearch').addEventListener('input', e => {
+      state.westernQuery = e.target.value;
+      renderCards(WESTERN_SCHOOLS, 'westernGrid', 'western', state.westernFilter, state.westernQuery);
+    });
+
+    document.getElementById('indianFilters').addEventListener('click', e => {
+      const pill = e.target.closest('.pill');
+      if (!pill) return;
+      state.indianFilter = pill.dataset.filter;
+      document.querySelectorAll('#indianFilters .pill').forEach(p => p.classList.toggle('active-indian', p === pill));
+      renderCards(INDIAN_SCHOOLS, 'indianGrid', 'indian', state.indianFilter, state.indianQuery);
+    });
+
+    document.getElementById('westernFilters').addEventListener('click', e => {
+      const pill = e.target.closest('.pill');
+      if (!pill) return;
+      state.westernFilter = pill.dataset.filter;
+      document.querySelectorAll('#westernFilters .pill').forEach(p => p.classList.toggle('active-western', p === pill));
+      renderCards(WESTERN_SCHOOLS, 'westernGrid', 'western', state.westernFilter, state.westernQuery);
+    });
+
+    function handleCardClick(e) {
+      const card = e.target.closest('[data-open-id]');
+      if (card) openDetail(card.dataset.openId, card.dataset.openType);
+    }
+    document.getElementById('indianGrid').addEventListener('click', handleCardClick);
+    document.getElementById('westernGrid').addEventListener('click', handleCardClick);
+    document.getElementById('indianGrid').addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); handleCardClick(e); } });
+    document.getElementById('westernGrid').addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); handleCardClick(e); } });
+
+    document.getElementById('modalClose').addEventListener('click', closeDetail);
+    document.getElementById('detailModal').addEventListener('click', e => {
+      if (e.target.id === 'detailModal') closeDetail();
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') closeDetail();
+    });
+
+    applyPreferences();
+    renderCards(INDIAN_SCHOOLS, 'indianGrid', 'indian', 'all', '');
+    renderCards(WESTERN_SCHOOLS, 'westernGrid', 'western', 'all', '');
+    renderComparison();
+    renderDialogues();
+    renderTimeline();
+    renderQuiz();
+  </script>
+</body>
+</html>
